@@ -1,1 +1,2 @@
 b55a6a97-d9be-4080-b9be-d78d9efac16c autoenable=true location=https://hub.datalad.org/leej3/con-site-specific-annex.git name=hub-storage type=git timestamp=1790864669s
+fc2468da-cac5-4557-a2cc-bece290e0d6c autoenable=true location=https://datasets.datalad.org/centerforopenneuroscience/con.org/sourcedata/con-site-specific/.git name=datasets.datalad.org_ type=git timestamp=1796059689s
