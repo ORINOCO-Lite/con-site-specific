@@ -911,6 +911,24 @@ assertions:
     confidence: certain
     captured: "2026-10-29"
 
+  - path: /associated_with/47/started/at_time
+    value: "2016-12-15"
+    bound: upper
+    kind: correspondence
+    source: email held by Yaroslav Halchenko, identified by YOH on 2026-12-01
+    locator: >-
+      email thread among the authors of an OHBM educational course proposal
+      led by Jean-Baptiste Poline, around 2016-12-15
+    quote: >-
+      Reproducible neuroimaging requires a new type of training / Jean-Baptiste
+      Poline, Satra Ghosh, Jeffrey S. Grethe, Yaroslav O. Halchenko, Christian
+      Haselgrove, Steven M. Hodge, Dorota Jarecka, Dave Keator, Maryann Martone,
+      Samuel A. Nastase, Nina Preuss, Adam Thomas, Matt Travers, Dave Kennedy.
+    note: >-
+      The first joint work YOH places: a ReproNim training-course submission to OHBM that both co-authored.  The date is as YOH recalls the thread ("around"), not read from the message here, hence approximate.  Her Nipype commits begin two months earlier (d1c99ff71, 2016-10-10), on a project YOH also contributes to, but without an exchange between them.
+    confidence: approximate
+    captured: "2026-12-01"
+
 pending:
   - proposed_path: /associated_with/42/started/at_time
     proposed_value: "2008"

@@ -1,0 +1,15 @@
+record: xyzrins:projects/nipype
+format: con-association-evidence-v1
+
+assertions:
+  - path: /associated_with/2/started/at_time
+    value: "2016-10-10"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/nipy/nipype
+    locator: d1c99ff71
+    quote: 'moving export FSLOUTPUTTYPE=NIFTI_GZ'
+    note: >-
+      Her first Nipype commit; 250 in all, through 2022-09-20, counted from a clone (one identity, Dorota Jarecka <djarecka@gmail.com>).  Her later work on Nipype 2 is in its own repository, nipype/pydra (1004 commits from 2018-10-08), which has no record here.
+    confidence: certain
+    captured: "2026-12-01"
