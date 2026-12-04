@@ -257,6 +257,36 @@ def label_problems(doc):
                    f"`{slot}` is {doc.get(slot)!r} -- {RULE['copy']}")
 
 
+ORCID_TYPE = "xyzri:ORCID"
+ORCID_CREATOR = "ror:04fa4r544"
+
+
+def orcid_problems(doc):
+    """Use the identifier type and creator that CON's consumers look for."""
+    attrs = doc.get("attributes")
+    if isinstance(attrs, list):
+        for n, attr in enumerate(attrs):
+            if isinstance(attr, dict) and attr.get("predicate") == "dlthings:orcid":
+                yield (f"/attributes/{n}: replace dlthings:orcid with an entry in "
+                       f"`identifiers` using schema_type: {ORCID_TYPE} and "
+                       f"creator: {ORCID_CREATOR}")
+
+    identifiers = doc.get("identifiers")
+    if not isinstance(identifiers, list):
+        return
+    for n, identifier in enumerate(identifiers):
+        if not isinstance(identifier, dict):
+            continue
+        creator = identifier.get("creator")
+        if isinstance(creator, dict):
+            creator = creator.get("pid")
+        typed = identifier.get("schema_type") == ORCID_TYPE
+        issued_by_orcid = creator == ORCID_CREATOR
+        if typed != issued_by_orcid:
+            yield (f"/identifiers/{n}: an ORCID must use schema_type: {ORCID_TYPE} "
+                   f"and creator: {ORCID_CREATOR}")
+
+
 # A record with both a marked-up and a plain description used to carry two
 # texts written separately, and they drifted: the plain one lost every link
 # and gained facts the page never showed.  For these classes the HTML is
@@ -343,6 +373,10 @@ def main():
 
         for msg in label_problems(doc):
             fails.append((path, msg))
+
+        if doc.get("schema_type") == "xyzri:XYZPerson":
+            for msg in orcid_problems(doc):
+                fails.append((path, msg))
 
         markup = description_html(doc)
         if (isinstance(markup, str) and doc.get("schema_type") in DERIVED_DESCRIPTION
