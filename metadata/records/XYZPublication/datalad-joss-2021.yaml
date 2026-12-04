@@ -55,6 +55,10 @@ attributed_to:
   roles:
   - marcrel:aut
   schema_type: dlthings:Attribution
+- object: xyzrins:persons/dorota-jarecka
+  roles:
+  - marcrel:aut
+  schema_type: dlthings:Attribution
 attributes:
 - predicate: bibo:locator
   schema_type: dlthings:AttributeSpecification
