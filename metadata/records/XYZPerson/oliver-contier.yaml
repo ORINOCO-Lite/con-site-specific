@@ -17,9 +17,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: University of Magdeburg, Germany
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/oliver-contier
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/OliverContier
@@ -54,8 +51,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-2983-4709
   schema_type: xyzri:ORCID
-- notation: oliver-contier
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: oliver-contier
   schema_type: dlthings:Identifier

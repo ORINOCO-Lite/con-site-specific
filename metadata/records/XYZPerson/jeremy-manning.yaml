@@ -31,9 +31,6 @@ attributes:
 - predicate: vcard:hasURL
   schema_type: dlthings:AttributeSpecification
   value: https://contextlab.github.io/documents/JRM_CV.html
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/jeremymanning
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Affiliated Faculty
@@ -53,8 +50,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0001-7613-4732
   schema_type: xyzri:ORCID
-- notation: jeremymanning
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: jeremymanning
   schema_type: dlthings:Identifier

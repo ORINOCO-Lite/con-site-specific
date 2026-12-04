@@ -20,9 +20,6 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:jwodder@gmail.com
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/jwodder
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus
@@ -46,8 +43,6 @@ family_name: Wodder
 formatted_name: John Wodder
 given_name: John
 identifiers:
-- notation: jwodder
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: jwodder
   schema_type: dlthings:Identifier

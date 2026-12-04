@@ -26,9 +26,6 @@ attributes:
 - predicate: vcard:hasURL
   schema_type: dlthings:AttributeSpecification
   value: http://www.lukejchang.com/cv.html
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/ljchang
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Affiliated Faculty
@@ -50,8 +47,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-6621-8120
   schema_type: xyzri:ORCID
-- notation: ljchang
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: ljchang
   schema_type: dlthings:Identifier

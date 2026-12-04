@@ -39,13 +39,7 @@ attributes:
   value: https://twitter.com/yarikoptic
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
-  value: https://fosstodon.org/@yarikoptic
-- predicate: foaf:account
-  schema_type: dlthings:AttributeSpecification
   value: https://www.facebook.com/yaroslav.halchenko
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/yarikoptic
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/yarik
@@ -81,10 +75,11 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0003-3456-2493
   schema_type: xyzri:ORCID
-- notation: yarikoptic
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: yarikoptic
+  schema_type: dlthings:Identifier
+- creator: https://fosstodon.org
+  notation: https://fosstodon.org/@yarikoptic
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/yaroslav-halchenko
 schema_type: xyzri:XYZPerson

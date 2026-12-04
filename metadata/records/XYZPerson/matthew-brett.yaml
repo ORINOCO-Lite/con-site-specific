@@ -26,9 +26,6 @@ attributes:
 - predicate: vcard:hasURL
   schema_type: dlthings:AttributeSpecification
   value: http://matthew.dynevor.org/research/cv.html
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/matthew-brett
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus Collaborators
@@ -57,8 +54,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0001-5500-2546
   schema_type: xyzri:ORCID
-- notation: matthew-brett
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: matthew-brett
   schema_type: dlthings:Identifier

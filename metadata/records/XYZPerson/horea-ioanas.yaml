@@ -29,9 +29,6 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/TheChymera
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/TheChymera
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/horeachristian
@@ -60,8 +57,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0001-7037-2449
   schema_type: xyzri:ORCID
-- notation: TheChymera
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: TheChymera
   schema_type: dlthings:Identifier

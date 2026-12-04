@@ -20,9 +20,6 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:Isaac.C.To@dartmouth.edu
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/candleindark
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/candleindark/
@@ -50,8 +47,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-4740-0824
   schema_type: xyzri:ORCID
-- notation: candleindark
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: candleindark
   schema_type: dlthings:Identifier

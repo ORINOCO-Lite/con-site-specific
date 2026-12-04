@@ -23,9 +23,6 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/jbpoline
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/jbpoline
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/jean-baptiste-poline-5923a04b
@@ -44,8 +41,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-9794-749X
   schema_type: xyzri:ORCID
-- notation: jbpoline
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: jbpoline
   schema_type: dlthings:Identifier

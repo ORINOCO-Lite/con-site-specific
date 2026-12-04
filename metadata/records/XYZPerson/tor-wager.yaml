@@ -31,15 +31,12 @@ attributes:
 - predicate: vcard:hasURL
   schema_type: dlthings:AttributeSpecification
   value: https://pbs.dartmouth.edu/sites/pbs/files/tor_wager_cv_current_v2.docx_.pdf
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/canlab
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Affiliated Faculty
 - predicate: dlthings:description_html
   schema_type: dlthings:AttributeSpecification
-  value: Dr. Wager and his lab have a dedication toward developing analysis methods for
+  value: Dr. Wager and <a href="https://github.com/canlab">his lab</a> have a dedication toward developing analysis methods for
     functional neuroimaging and sharing ideas, tools, and scientific data with the scientific
     community and public. At the moment Tor is also leading <a href="https://www.dartmouth.edu/dbic/">Dartmouth
     Brain Imaging Center (DBIC)</a> where CON pilots various deployments and automations
@@ -58,8 +55,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-1936-5574
   schema_type: xyzri:ORCID
-- notation: torwager
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: torwager
   schema_type: dlthings:Identifier

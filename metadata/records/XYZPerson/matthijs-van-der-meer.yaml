@@ -29,9 +29,6 @@ attributes:
 - predicate: vcard:hasURL
   schema_type: dlthings:AttributeSpecification
   value: http://vandermeerlab.org/mvdm_cv.pdf
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/vandermeerlab
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Affiliated Faculty
@@ -51,8 +48,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-2206-4473
   schema_type: xyzri:ORCID
-- notation: vandermeerlab
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: vandermeerlab
   schema_type: dlthings:Identifier

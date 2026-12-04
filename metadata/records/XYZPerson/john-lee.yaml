@@ -8,9 +8,6 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:leej3@dartmouth.edu?Subject=Hello John @CON
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/leej3
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/leej3
@@ -44,7 +41,8 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0001-5884-4247
   schema_type: xyzri:ORCID
-- notation: leej3
+- creator: rrid:SCR_002630
+  notation: leej3
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/john-lee
 schema_type: xyzri:XYZPerson

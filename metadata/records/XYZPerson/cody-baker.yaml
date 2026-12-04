@@ -20,9 +20,6 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:cody.c.baker.phd@gmail.com?Subject=Hello Cody @CON
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/CodyCBakerPhD
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/cody-c-baker
@@ -39,7 +36,7 @@ attributes:
     in uploading several hundred terabytes of neurophysiology datasets to NIH archives.
     Currently working on <a href="https://github.com/dandi/dandi-infrastructure">DANDI
     infrastructure</a>.
-- predicate: dlthings:home_page
+- predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://codycbakerphd.com
 delegated_by:
@@ -59,8 +56,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-0829-4790
   schema_type: xyzri:ORCID
-- notation: CodyCBakerPhD
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: CodyCBakerPhD
   schema_type: dlthings:Identifier

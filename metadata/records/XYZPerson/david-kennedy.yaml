@@ -28,9 +28,6 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://x.com/dnkennedy44
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/dnkennedy
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/david-kennedy-2273ba/
@@ -49,8 +46,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-9377-0797
   schema_type: xyzri:ORCID
-- notation: dnkennedy
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: dnkennedy
   schema_type: dlthings:Identifier

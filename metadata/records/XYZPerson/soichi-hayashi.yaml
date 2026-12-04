@@ -20,9 +20,6 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/soichih
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/soichih
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/soichihayashi/
@@ -38,7 +35,7 @@ attributes:
     He helped us save both COVID-times virtual OHBMs.
     A hacker who likes coding, cooking, bicycling, hiking, gardening, and just
     about anything else.
-- predicate: dlthings:home_page
+- predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://soichi.us
 delegated_by:
@@ -57,8 +54,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0003-3641-3491
   schema_type: xyzri:ORCID
-- notation: soichih
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: soichih
   schema_type: dlthings:Identifier
