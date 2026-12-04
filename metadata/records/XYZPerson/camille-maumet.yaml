@@ -8,9 +8,6 @@ attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://camillemaumet.com
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/cmaumet
 - predicate: dlthings:description_html
   schema_type: dlthings:AttributeSpecification
   value: Studies neuroimaging reproducibility, and in particular the variability that
@@ -33,5 +30,8 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-6290-553X
   schema_type: xyzri:ORCID
+- creator: rrid:SCR_002630
+  notation: cmaumet
+  schema_type: dlthings:Identifier
 pid: xyzrins:persons/camille-maumet
 schema_type: xyzri:XYZPerson

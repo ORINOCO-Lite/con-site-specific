@@ -23,9 +23,6 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/francopestilli
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0002-2469-0494
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Collaborators
@@ -33,12 +30,6 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: Franco is the director and founder of the partner project and cloud computing
     platform <a href="https://brainlife.io" class="brainlife.io">brainlife.io</a>.
-- predicate: dlthings:scholar
-  schema_type: dlthings:AttributeSpecification
-  value: https://scholar.google.com/citations?user=gh_KorwAAAAJ&hl=en
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/francopestilli
 description: Franco is the director and founder of the partner project and cloud computing
   platform brainlife.io.
 display_label: Franco Pestilli
@@ -46,10 +37,14 @@ family_name: Pestilli
 formatted_name: Franco Pestilli
 given_name: Franco
 identifiers:
-- notation: francopestilli
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0002-2469-0494
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: francopestilli
+  schema_type: dlthings:Identifier
+- creator: https://scholar.google.com/
+  notation: gh_KorwAAAAJ
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/franco-pestilli
 schema_type: xyzri:XYZPerson

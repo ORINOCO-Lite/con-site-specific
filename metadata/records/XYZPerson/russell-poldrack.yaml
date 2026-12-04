@@ -25,9 +25,6 @@ attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://poldracklab.org
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/poldrack
 - predicate: dlthings:description_html
   schema_type: dlthings:AttributeSpecification
   value: PI of <a href="xyzrins:projects/openneuro">OpenNeuro</a> and, before it, of <a href="https://openfmri.org">OpenfMRI</a>,
