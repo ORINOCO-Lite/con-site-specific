@@ -16,6 +16,52 @@
     {%- set _ = p.update({'position': p.get('position', []) + [attribute.value]}) -%}
   {%- endif -%}
 {%- endfor -%}
+{%- set contacts = [] -%}
+{%- set seen = [] -%}
+{%- set labels = {
+  'vcard:hasEmail': 'Email', 'vcard:Email': 'Email',
+  'vcard:hasTelephone': 'Phone', 'foaf:homepage': 'Website',
+  'vcard:hasURL': 'CV', 'foaf:weblog': 'Blog'
+} -%}
+{%- set explicit_email = attributes|default([])|selectattr('predicate', 'equalto', 'vcard:hasEmail')|list -%}
+{%- for attribute in attributes|default([]) -%}
+  {%- set pred = attribute.predicate -%}
+  {%- set value = attribute.value -%}
+  {%- set label = labels.get(pred) -%}
+  {%- if pred == 'foaf:account' -%}
+    {%- set host = value.split('/')[2] if '://' in value else '' -%}
+    {%- set label = {'www.linkedin.com': 'LinkedIn', 'linkedin.com': 'LinkedIn',
+      'twitter.com': 'Twitter', 'x.com': 'Twitter',
+      'www.facebook.com': 'Facebook'}.get(host, 'Profile') -%}
+  {%- endif -%}
+  {%- if pred == 'vcard:Email' -%}
+    {%- set value = 'mailto:' ~ value -%}
+  {%- endif -%}
+  {%- if label and value not in seen
+      and not (pred == 'vcard:Email' and explicit_email)
+      and not value.rstrip('/').endswith('centerforopenneuroscience.org/whoweare')
+      and 'plus.google.com/' not in value -%}
+    {%- set _ = contacts.append('[' ~ label ~ '](<' ~ value.replace(' ', '%20').replace('<', '%3C').replace('>', '%3E') ~ '>)') -%}
+    {%- set _ = seen.append(value) -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for identifier in identifiers|default([]) -%}
+  {%- set creator = identifier.creator|default('') -%}
+  {%- set issuer = creator.pid|default('') if creator is mapping else creator -%}
+  {%- set notation = identifier.notation|default('') -%}
+  {%- if identifier.schema_type == 'dlthings:Identifier' and notation -%}
+    {%- if issuer == 'https://scholar.google.com/' -%}
+      {%- set _ = contacts.append('[Google Scholar](<https://scholar.google.com/citations?user=' ~ notation ~ '>)') -%}
+    {%- elif issuer is string and '://' in issuer
+        and (issuer.split('/')[2] in ['fosstodon.org', 'mas.to', 'masto.ai']
+        or issuer.split('/')[2].startswith('mastodon.'))
+        and notation.startswith(issuer.rstrip('/') ~ '/@') -%}
+      {%- set _ = contacts.append('[Mastodon](<' ~ notation ~ '>)') -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
 ---
 {{ {'title': given_name ~ ' ' ~ family_name, 'params': p} | toyaml }}
 ---
+
+{{ contacts|join(' · ') }}
