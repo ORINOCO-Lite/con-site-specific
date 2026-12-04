@@ -1,0 +1,22 @@
+record: xyzrins:publications/talk-2026-linkml-dandi-schema
+format: con-association-evidence-v1
+assertions:
+- path: /generated_by/0/at_time
+  value: '2026-12-03'
+  bound: exact
+  kind: publication
+  source: https://linkml.io/linkml/get-involved/symposium-2026-schedule.html
+  locator: Thursday, December 3, 2026 -- Session 5, 18:40-18:50 UTC
+  quote: 'From Pydantic to LinkML without changing the schema: migrating the DANDI archive metadata
+    models Yaroslav Halchenko Center for Open Neuroscience 18:40–18:50'
+  note: The symposium schedule places the talk on Thursday, December 3.
+  confidence: certain
+  captured: '2026-12-03'
+- path: /identifiers/0/notation
+  value: 10.5281/zenodo.24789455
+  kind: registry
+  source: https://doi.org/10.5281/zenodo.24789455
+  locator: Zenodo record 24789456, conceptdoi
+  note: The DOI of all versions of the deposit, in the CON and LinkML communities on Zenodo.
+  confidence: certain
+  captured: '2026-12-03'
