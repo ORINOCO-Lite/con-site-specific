@@ -43,3 +43,15 @@ assertions:
     would_confirm: the DANDI proposal or kickoff records naming CatalystNeuro
     witness: xyzrins:persons/yaroslav-halchenko
     captured: "2026-10-13"
+
+  - path: /associated_with/3/started/at_time
+    value: "2021-03-26"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/dandi/dandi-cli
+    locator: e781e299
+    quote: 'small fix to migrate2newschema so it doesnt modify original data'
+    note: >-
+      Her first commit across the DANDI repositories, part of the migration to the new metadata model; dandi-schema follows the next day (2a121c0, "adding to_cite").  Counted from clones with `git log --author`: 50 commits to dandi-schema (through 2023-06-16), 60 to dandi-cli, 66 to dandi-archive.
+    confidence: certain
+    captured: "2026-12-01"

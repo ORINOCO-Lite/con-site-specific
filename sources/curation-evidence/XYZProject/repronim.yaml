@@ -13,3 +13,22 @@ assertions:
       The start of the P41 project, from the funder's own record; the same date on all its subprojects.  A start stated by a registry, not a trace of work, so `exact` rather than a bound.
     confidence: certain
     captured: "2026-10-29"
+
+  - path: /associated_with/4/started/at_time
+    value: "2016-12-15"
+    bound: upper
+    kind: correspondence
+    source: email held by Yaroslav Halchenko, identified by YOH on 2026-12-01
+    locator: >-
+      email thread among the authors of an OHBM educational course proposal
+      led by Jean-Baptiste Poline, around 2016-12-15
+    quote: >-
+      Reproducible neuroimaging requires a new type of training / Jean-Baptiste
+      Poline, Satra Ghosh, Jeffrey S. Grethe, Yaroslav O. Halchenko, Christian
+      Haselgrove, Steven M. Hodge, Dorota Jarecka, Dave Keator, Maryann Martone,
+      Samuel A. Nastase, Nina Preuss, Adam Thomas, Matt Travers, Dave Kennedy.
+    note: >-
+      The ReproNim team wrote this proposal, and she is on it as a member of the MIT site, where the ReproNim site still lists her as Research Scientist (about_us.html).  That page first named her on 2018-05-12 (4efc9fe in ReproNim/repronim.github.io), later than this.
+    confidence: approximate
+    would_confirm: the Date header of the first message of that thread, in YOH's mail archive
+    captured: "2026-12-01"
