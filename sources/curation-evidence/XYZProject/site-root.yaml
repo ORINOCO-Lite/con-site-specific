@@ -927,6 +927,7 @@ assertions:
     note: >-
       The first joint work YOH places: a ReproNim training-course submission to OHBM that both co-authored.  The date is as YOH recalls the thread ("around"), not read from the message here, hence approximate.  Her Nipype commits begin two months earlier (d1c99ff71, 2016-10-10), on a project YOH also contributes to, but without an exchange between them.
     confidence: approximate
+    would_confirm: the Date header of the first message of that thread, in YOH's mail archive
     captured: "2026-12-01"
 
 pending:

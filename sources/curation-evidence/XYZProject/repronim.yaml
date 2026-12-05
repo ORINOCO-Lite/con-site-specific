@@ -30,4 +30,5 @@ assertions:
     note: >-
       The ReproNim team wrote this proposal, and she is on it as a member of the MIT site, where the ReproNim site still lists her as Research Scientist (about_us.html).  That page first named her on 2018-05-12 (4efc9fe in ReproNim/repronim.github.io), later than this.
     confidence: approximate
+    would_confirm: the Date header of the first message of that thread, in YOH's mail archive
     captured: "2026-12-01"
