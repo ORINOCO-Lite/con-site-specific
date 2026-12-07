@@ -1,0 +1,35 @@
+attributes:
+- predicate: dlthings:tier
+  schema_type: dlthings:AttributeSpecification
+  value: Collaborators
+- predicate: dlthings:position
+  schema_type: dlthings:AttributeSpecification
+  value: Research Scientist, Massachusetts Institute of Technology
+- predicate: dlthings:github
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/djarecka
+- predicate: foaf:account
+  schema_type: dlthings:AttributeSpecification
+  value: https://www.linkedin.com/in/djarecka/
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: Research Scientist in Satrajit Ghosh's group at MIT and a member of the <a href="xyzrins:projects/repronim">ReproNim</a>
+    team, trained as an atmospheric physicist. The lead developer of <a href="https://github.com/nipype/pydra">Pydra</a>,
+    the dataflow engine of Nipype 2, after contributing to <a href="xyzrins:projects/nipype">Nipype</a>
+    itself; she also shaped the <a href="https://github.com/dandi/dandi-schema">dandi-schema</a>
+    metadata model of <a href="xyzrins:projects/dandi">DANDI</a> and develops <a href="https://github.com/ReproNim/reproschema">ReproSchema</a>.
+description: Research Scientist in Satrajit Ghosh's group at MIT and a member of the ReproNim
+  team, trained as an atmospheric physicist. The lead developer of Pydra, the dataflow engine
+  of Nipype 2, after contributing to Nipype itself; she also shaped the dandi-schema metadata
+  model of DANDI and develops ReproSchema.
+family_name: Jarecka
+given_name: Dorota
+identifiers:
+- creator: ror:04fa4r544
+  notation: 0000-0001-8282-2988
+  schema_type: xyzri:ORCID
+- creator: rrid:SCR_002630
+  notation: djarecka
+  schema_type: dlthings:Identifier
+pid: xyzrins:persons/dorota-jarecka
+schema_type: xyzri:XYZPerson

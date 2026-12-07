@@ -9,6 +9,14 @@ associated_with:
   roles:
   - marcrel:ctb
   schema_type: dlthings:Association
+- description: 250 commits.
+  object: xyzrins:persons/dorota-jarecka
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+  started:
+    at_time: '2016-10-10'
+    schema_type: dlthings:Start
 attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
