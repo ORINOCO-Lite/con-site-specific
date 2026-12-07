@@ -14,6 +14,14 @@ associated_with:
   roles:
   - obo:NCIT_C19924
   schema_type: dlthings:Association
+- description: 50 commits to dandi-schema, 60 to dandi-cli, 66 to dandi-archive.
+  object: xyzrins:persons/dorota-jarecka
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+  started:
+    at_time: '2021-03-26'
+    schema_type: dlthings:Start
 attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification

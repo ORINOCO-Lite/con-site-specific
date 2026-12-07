@@ -18,6 +18,14 @@ associated_with:
   roles:
   - obo:NCIT_C25936
   schema_type: dlthings:Association
+- description: Research Scientist at the MIT site.
+  object: xyzrins:persons/dorota-jarecka
+  roles:
+  - marcrel:rtm
+  schema_type: dlthings:Association
+  started:
+    at_time: '2016-12-15'
+    schema_type: dlthings:Start
 attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
