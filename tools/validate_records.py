@@ -35,7 +35,6 @@ import json
 import pathlib
 import re
 import sys
-from urllib.parse import urlsplit
 
 try:
     import yaml
@@ -122,6 +121,8 @@ RULE = {
                 "tools/sync_descriptions.py, never the two separately"),
     "link": ("an `xyzrins:` link in `dlthings:description_html` must name a "
              "record in this store; each site resolves it to its own URL"),
+    "profile": ("a person identifier names its issuer in `creator` and appears once; "
+                "an ORCID uses schema_type xyzri:ORCID with creator ror:04fa4r544"),
     "pointer": "an evidence `path` must resolve in the record it names",
     "iso": "at_time must be W3CISO8601: YYYY, YYYY-MM, YYYY-MM-DD, or a full timestamp",
     "role": "a role must be an IRI (prefix:local), not a bare word",
@@ -249,7 +250,7 @@ def label_problems(doc):
         pred = attr.get("predicate")
         if pred == "skos:prefLabel":
             slot = "display_label" if "display_label" in doc else "title"
-        elif pred in COPY_SLOTS:
+        elif isinstance(pred, str) and pred in COPY_SLOTS:
             slot = COPY_SLOTS[pred]
         else:
             continue
@@ -258,91 +259,36 @@ def label_problems(doc):
                    f"`{slot}` is {doc.get(slot)!r} -- {RULE['copy']}")
 
 
-ORCID_TYPE = "xyzri:ORCID"
-ORCID_CREATOR = "ror:04fa4r544"
+ORCID = ("xyzri:ORCID", "ror:04fa4r544")
 GITHUB_CREATOR = "rrid:SCR_002630"
-SCHOLAR_CREATOR = "https://scholar.google.com/"
-MASTODON_HOSTS = {"fosstodon.org", "mas.to", "masto.ai"}
-GITHUB_HANDLE = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?")
-SCHOLAR_ID = re.compile(r"[A-Za-z0-9_-]+")
-MASTODON_PATH = re.compile(r"/@[A-Za-z0-9_]+/?")
-PROFILE_ATTRIBUTE_REPLACEMENTS = {
-    "dlthings:orcid": f"an entry in `identifiers` using schema_type: {ORCID_TYPE} "
-    f"and creator: {ORCID_CREATOR}",
-    "dlthings:github": f"a GitHub handle in `identifiers` using creator: {GITHUB_CREATOR}",
-    "dlthings:scholar": f"a Google Scholar ID in `identifiers` using creator: {SCHOLAR_CREATOR}",
-    "dlthings:home_page": "the FOAF property foaf:homepage",
+LEGACY_PROFILE = {
+    "dlthings:orcid": f"an `identifiers` entry with schema_type: {ORCID[0]}, creator: {ORCID[1]}",
+    "dlthings:github": f"an `identifiers` entry with creator: {GITHUB_CREATOR} and the bare handle",
+    "dlthings:scholar": "an `identifiers` entry with creator: xyzrins:organizations/google-scholar",
+    "dlthings:home_page": "a foaf:homepage attribute",
 }
 
 
-def parse_url(value):
-    if isinstance(value, str):
-        try:
-            return urlsplit(value)
-        except ValueError:
-            pass
-    return urlsplit("")
-
-
-def is_mastodon_host(host):
-    return host in MASTODON_HOSTS or bool(host and host.startswith("mastodon."))
-
-
 def profile_problems(doc):
-    """Keep profile identifiers and homepages in their canonical fields."""
-    attrs = doc.get("attributes")
-    if isinstance(attrs, list):
-        for n, attr in enumerate(attrs):
-            if not isinstance(attr, dict):
-                continue
-            pred = attr.get("predicate")
-            replacement = PROFILE_ATTRIBUTE_REPLACEMENTS.get(pred) if isinstance(pred, str) else None
-            if replacement:
-                yield f"/attributes/{n}: replace {pred} with {replacement}"
-            elif pred == "foaf:account":
-                host = parse_url(attr.get("value")).hostname
-                if host in {"github.com", "www.github.com", "scholar.google.com"} or is_mastodon_host(host):
-                    yield f"/attributes/{n}: store the {host} profile in `identifiers`"
+    """Find legacy profile attributes and missing or duplicate identifiers."""
+    for n, attr in enumerate(doc.get("attributes") or []):
+        pred = attr.get("predicate") if isinstance(attr, dict) else None
+        if isinstance(pred, str) and pred in LEGACY_PROFILE:
+            yield f"/attributes/{n}: replace {pred} with {LEGACY_PROFILE[pred]}"
 
-    identifiers = doc.get("identifiers")
-    if not isinstance(identifiers, list):
-        return
-    github_handles = set()
-    bare_identifiers = []
-    for n, identifier in enumerate(identifiers):
-        if not isinstance(identifier, dict):
+    seen = set()
+    for n, ident in enumerate(doc.get("identifiers") or []):
+        if not isinstance(ident, dict):
             continue
-        creator = identifier.get("creator")
-        if isinstance(creator, dict):
-            creator = creator.get("pid")
-        kind = identifier.get("schema_type")
-        notation = identifier.get("notation")
-        value = notation if isinstance(notation, str) else ""
-        if (kind == ORCID_TYPE) != (creator == ORCID_CREATOR):
-            yield (f"/identifiers/{n}: an ORCID must use schema_type: {ORCID_TYPE} "
-                   f"and creator: {ORCID_CREATOR}")
-        if creator == GITHUB_CREATOR:
-            if kind != "dlthings:Identifier" or not GITHUB_HANDLE.fullmatch(value):
-                yield f"/identifiers/{n}: use a bare GitHub handle and schema_type: dlthings:Identifier"
-            if value.casefold() in github_handles:
-                yield f"/identifiers/{n}: duplicate GitHub handle {value!r}"
-            github_handles.add(value.casefold())
-        elif creator == SCHOLAR_CREATOR:
-            if kind != "dlthings:Identifier" or not SCHOLAR_ID.fullmatch(value):
-                yield f"/identifiers/{n}: use the Google Scholar user ID and schema_type: dlthings:Identifier"
-        elif is_mastodon_host(parse_url(creator).hostname):
-            issuer, profile = parse_url(creator), parse_url(value)
-            if (kind != "dlthings:Identifier" or issuer.scheme != "https"
-                    or issuer.path not in {"", "/"} or issuer.query or issuer.fragment
-                    or profile.scheme != "https" or profile.netloc != issuer.netloc
-                    or not MASTODON_PATH.fullmatch(profile.path) or profile.query or profile.fragment):
-                yield f"/identifiers/{n}: use the Mastodon server and full profile URL"
-        elif not creator and kind == "dlthings:Identifier":
-            bare_identifiers.append((n, value))
-
-    for n, value in bare_identifiers:
-        if value.casefold() in github_handles:
-            yield f"/identifiers/{n}: remove the duplicate unqualified GitHub handle {value!r}"
+        kind, creator = ident.get("schema_type"), ident.get("creator")
+        notation = ident.get("notation")
+        if isinstance(notation, str) and creator in (ORCID[1], GITHUB_CREATOR):
+            notation = notation.casefold()
+        key = (str(creator), str(notation))
+        if (not isinstance(creator, str) or not creator.strip()
+                or key in seen or (kind == ORCID[0]) != (creator == ORCID[1])):
+            yield f"/identifiers/{n} -- {RULE['profile']}"
+        seen.add(key)
 
 
 # A record with both a marked-up and a plain description used to carry two

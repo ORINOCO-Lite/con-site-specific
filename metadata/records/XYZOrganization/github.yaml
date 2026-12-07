@@ -1,3 +1,7 @@
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/
 name: GitHub
 pid: rrid:SCR_002630
 schema_type: xyzri:XYZOrganization

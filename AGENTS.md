@@ -24,6 +24,15 @@ In a hand-written record, put each fact in one place:
 - Keep `description` (plain text) and, where links help, the `dlthings:description_html` attribute.
   For a person or a project, write only the HTML: `description` is its lead as plain text, so run `tools/sync_descriptions.py` after editing it, and `validate_records.py` fails if the two differ.
   Both sites render the HTML where there is one.
+- Store ORCID and GitHub accounts under `identifiers`, with a `creator` that identifies the issuer.
+  For ORCID, use `schema_type: xyzri:ORCID`, `creator: ror:04fa4r544`, and the bare ORCID number.
+  For GitHub, use `schema_type: dlthings:Identifier`, `creator: rrid:SCR_002630`, and the bare handle.
+  A lab account belongs to the lab record.
+- Store Mastodon and Google Scholar profiles under `identifiers` with `schema_type: dlthings:Identifier`.
+  For Mastodon, use the server record as `creator` and the profile URL as `notation`.
+  For Scholar, use `creator: xyzrins:organizations/google-scholar` and the profile's `user` ID.
+  Put a personal homepage in `foaf:homepage` and an institutional profile in `foaf:account`.
+  The curation gate rejects `dlthings:orcid`, `dlthings:github`, `dlthings:scholar`, and `dlthings:home_page`.
 - Link to another record by its pid, `<a href="xyzrins:projects/datalad">`, not by a URL of either site; each site resolves it, and `validate_records.py` checks that the record exists.
 
 Append new entries to the end of a list such as `associated_with`.

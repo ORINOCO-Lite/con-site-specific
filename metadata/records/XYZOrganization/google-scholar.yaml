@@ -1,0 +1,7 @@
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://scholar.google.com/
+name: Google Scholar
+pid: xyzrins:organizations/google-scholar
+schema_type: xyzri:XYZOrganization

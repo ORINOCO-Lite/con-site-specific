@@ -43,7 +43,7 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: francopestilli
   schema_type: dlthings:Identifier
-- creator: https://scholar.google.com/
+- creator: xyzrins:organizations/google-scholar
   notation: gh_KorwAAAAJ
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/franco-pestilli

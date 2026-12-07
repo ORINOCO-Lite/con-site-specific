@@ -48,9 +48,6 @@ identifiers:
 - creator: ror:04fa4r544
   notation: 0000-0002-2206-4473
   schema_type: xyzri:ORCID
-- creator: rrid:SCR_002630
-  notation: vandermeerlab
-  schema_type: dlthings:Identifier
 nickname: Matt
 pid: xyzrins:persons/matthijs-van-der-meer
 schema_type: xyzri:XYZPerson

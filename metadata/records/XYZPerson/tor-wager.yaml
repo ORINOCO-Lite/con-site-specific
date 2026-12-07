@@ -36,7 +36,7 @@ attributes:
   value: Affiliated Faculty
 - predicate: dlthings:description_html
   schema_type: dlthings:AttributeSpecification
-  value: Dr. Wager and <a href="https://github.com/canlab">his lab</a> have a dedication toward developing analysis methods for
+  value: Dr. Wager and <a href="xyzrins:organizations/canlab">his lab</a> have a dedication toward developing analysis methods for
     functional neuroimaging and sharing ideas, tools, and scientific data with the scientific
     community and public. At the moment Tor is also leading <a href="https://www.dartmouth.edu/dbic/">Dartmouth
     Brain Imaging Center (DBIC)</a> where CON pilots various deployments and automations
