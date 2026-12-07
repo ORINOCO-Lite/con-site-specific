@@ -271,13 +271,18 @@ LEGACY_PROFILE = {
 
 def profile_problems(doc):
     """Find legacy profile attributes and missing or duplicate identifiers."""
-    for n, attr in enumerate(doc.get("attributes") or []):
-        pred = attr.get("predicate") if isinstance(attr, dict) else None
-        if isinstance(pred, str) and pred in LEGACY_PROFILE:
-            yield f"/attributes/{n}: replace {pred} with {LEGACY_PROFILE[pred]}"
+    attributes = doc.get("attributes")
+    if isinstance(attributes, list):
+        for n, attr in enumerate(attributes):
+            pred = attr.get("predicate") if isinstance(attr, dict) else None
+            if isinstance(pred, str) and pred in LEGACY_PROFILE:
+                yield f"/attributes/{n}: replace {pred} with {LEGACY_PROFILE[pred]}"
 
+    identifiers = doc.get("identifiers")
+    if not isinstance(identifiers, list):
+        return
     seen = set()
-    for n, ident in enumerate(doc.get("identifiers") or []):
+    for n, ident in enumerate(identifiers):
         if not isinstance(ident, dict):
             continue
         kind, creator = ident.get("schema_type"), ident.get("creator")
