@@ -35,6 +35,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlsplit
 
 try:
     import yaml
@@ -261,10 +262,17 @@ def label_problems(doc):
 
 ORCID = ("xyzri:ORCID", "ror:04fa4r544")
 GITHUB_CREATOR = "rrid:SCR_002630"
+SCHOLAR_CREATOR = "rrid:SCR_008878"
+PROFILE_ISSUERS = {
+    "fosstodon.org": "http://www.wikidata.org/entity/Q115223367",
+    "github.com": GITHUB_CREATOR,
+    "orcid.org": ORCID[1],
+    "scholar.google.com": SCHOLAR_CREATOR,
+}
 LEGACY_PROFILE = {
     "dlthings:orcid": f"an `identifiers` entry with schema_type: {ORCID[0]}, creator: {ORCID[1]}",
     "dlthings:github": f"an `identifiers` entry with creator: {GITHUB_CREATOR} and the bare handle",
-    "dlthings:scholar": "an `identifiers` entry with creator: xyzrins:organizations/google-scholar",
+    "dlthings:scholar": f"an `identifiers` entry with creator: {SCHOLAR_CREATOR}",
     "dlthings:home_page": "a foaf:homepage attribute",
 }
 
@@ -277,6 +285,14 @@ def profile_problems(doc):
             pred = attr.get("predicate") if isinstance(attr, dict) else None
             if isinstance(pred, str) and pred in LEGACY_PROFILE:
                 yield f"/attributes/{n}: replace {pred} with {LEGACY_PROFILE[pred]}"
+            elif pred == "foaf:account" and isinstance(attr.get("value"), str):
+                try:
+                    host = urlsplit(attr["value"]).hostname or ""
+                except ValueError:
+                    continue
+                issuer = PROFILE_ISSUERS.get(host.removeprefix("www."))
+                if issuer:
+                    yield f"/attributes/{n}: store this profile under `identifiers` with creator: {issuer}"
 
     identifiers = doc.get("identifiers")
     if not isinstance(identifiers, list):

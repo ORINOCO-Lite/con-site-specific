@@ -3,5 +3,5 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://fosstodon.org/
 name: Fosstodon
-pid: xyzrins:organizations/fosstodon
+pid: http://www.wikidata.org/entity/Q115223367
 schema_type: xyzri:XYZOrganization

@@ -78,7 +78,7 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: yarikoptic
   schema_type: dlthings:Identifier
-- creator: xyzrins:organizations/fosstodon
+- creator: http://www.wikidata.org/entity/Q115223367
   notation: https://fosstodon.org/@yarikoptic
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/yaroslav-halchenko
