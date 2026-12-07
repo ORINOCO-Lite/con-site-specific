@@ -11,7 +11,7 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:syshirazi@ucsd.edu
-- predicate: foaf:account
+- predicate: foaf:page
   schema_type: dlthings:AttributeSpecification
   value: https://profiles.ucsd.edu/seyedyahya.shirazi
 - predicate: dlthings:tier
