@@ -1,0 +1,13 @@
+record: xyzrins:publications/talk-2026-neurousrse-standards
+format: con-association-evidence-v1
+assertions:
+- path: /generated_by/0/at_time
+  value: '2026-12-09'
+  bound: exact
+  kind: publication
+  source: con/talks:2026-neurousrse-standards.html
+  locator: title slide, con/talks 52ebf1c
+  quote: Neuro US-RSE virtual meetup — December 9th, 2026
+  note: The deck names the meeting and the day it was given.
+  confidence: certain
+  captured: '2026-12-09'
