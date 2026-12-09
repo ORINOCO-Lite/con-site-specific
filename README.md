@@ -52,12 +52,14 @@ The downstream pins the content commit and sets `tool.orinoco.media.annex = true
 Builds retrieve and verify media from the public [DataLad Hub sibling](https://hub.datalad.org/leej3/con-site-specific-annex).
 No upload credential is needed to build.
 
-Binary media under `assets/` and `static/` use Annex.
-Metadata, reviewed decisions, configuration, editorial text, and the existing portrait and logo page resources under `content/` remain in Git.
+Binary media under `content/`, `assets/` and `static/` use Annex.
+Metadata, reviewed decisions, configuration and editorial text remain in Git.
 The media storage conversion rewrote historical commits while preserving their authored changes and media bytes.
 Use a fresh clone after this migration; do not merge an older checkout's history back into the repository.
 
 Before publishing new media, upload its Annex content and publish the shared `git-annex` branch, then advance the downstream's content gitlink.
+CI fails a change whose media cannot be fetched that way; `tools/check-annex-content` runs the same check in a fresh clone of the pushed branch.
+It reads this repository's `git-annex` branch, so after publishing that branch re-run the check on an open pull request.
 Follow the package's [Annex media guide](https://github.com/ORINOCO-Lite/orinoco-lite-dev/blob/main/docs/agents/annex-media.md) for native sibling configuration and publication commands.
 
 ## Edit, validate, and preview
