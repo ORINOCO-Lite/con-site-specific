@@ -1,0 +1,23 @@
+#!/bin/bash
+# Fetch, and verify, the content of every annexed file of the store from its
+# public remotes, as a downstream build does.  Fails for a file whose content
+# was committed but not uploaded, or whose upload was not recorded in the
+# git-annex branch on GitHub (see README.md, "DataLad integration and media").
+#
+# Usage:  tools/check-annex-content
+#
+# Needs git-annex.  Run it in a fresh clone of the pushed branch: in a working
+# clone, content you already have, and your own remotes, count as found.
+set -eu
+cd "$(dirname "$0")/.."
+
+# `git annex init` commits to the git-annex branch; a CI runner has no identity
+if ! git var GIT_COMMITTER_IDENT >/dev/null 2>&1; then
+	export GIT_AUTHOR_NAME=check-annex-content GIT_AUTHOR_EMAIL=ci@localhost
+	export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL
+fi
+
+git fetch -q origin '+refs/heads/git-annex:refs/remotes/origin/git-annex'
+git config remote.origin.annex-ignore true   # GitHub holds no content
+git annex init -q   # enables the remotes marked autoenable
+git -c annex.retry=3 annex get .
