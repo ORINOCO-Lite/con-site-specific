@@ -13,7 +13,7 @@ attributes:
   value: 'NWB User Days 2021 (HCK11)'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/8OMLmUnc6Cs
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/8OMLmUnc6Cs?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

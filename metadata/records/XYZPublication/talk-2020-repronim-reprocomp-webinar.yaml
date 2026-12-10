@@ -15,7 +15,7 @@ attributes:
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2020-repronim-reprocomp-webinar/index.html
   schema_type: dlthings:AttributeSpecification
 - predicate: schema:video
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/dwBtrpI2iS0
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/dwBtrpI2iS0?tab=local
   schema_type: dlthings:AttributeSpecification
 characterized_by:
 - object: bibo:Slideshow

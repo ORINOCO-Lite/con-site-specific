@@ -13,7 +13,7 @@ attributes:
   value: 'OHBM 2023 Educational Course: Open and Reproducible Neuroimaging, Montreal'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/cYQWk8eQLlI
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/cYQWk8eQLlI?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

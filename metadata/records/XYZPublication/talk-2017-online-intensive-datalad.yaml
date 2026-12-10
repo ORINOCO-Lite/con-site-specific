@@ -22,7 +22,7 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2017-online-intensive-datalad.pdf
 - predicate: schema:video
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/5R-lFlFBciE
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/5R-lFlFBciE?tab=local
   schema_type: dlthings:AttributeSpecification
 characterized_by:
 - object: bibo:Slideshow

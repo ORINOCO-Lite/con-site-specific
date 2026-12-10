@@ -13,7 +13,7 @@ attributes:
   value: 'Open Science in Action Symposium, The Neuro, Montreal'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/6QoFWqfIZDU
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/6QoFWqfIZDU?tab=local
 - predicate: bibo:authorList
   schema_type: dlthings:AttributeSpecification
   value: 'Ariel Rokem; Yaroslav O. Halchenko'

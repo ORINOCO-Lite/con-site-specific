@@ -15,7 +15,7 @@ attributes:
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2024-distribits-datalad.html
   schema_type: dlthings:AttributeSpecification
 - predicate: schema:video
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/Mkb7qpYaL7o
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/Mkb7qpYaL7o?tab=local
   schema_type: dlthings:AttributeSpecification
 characterized_by:
 - object: bibo:Slideshow

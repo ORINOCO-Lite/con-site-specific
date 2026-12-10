@@ -13,7 +13,7 @@ attributes:
   value: 'NIF NeuroTools Webinar'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/59CE6iOr45k
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/59CE6iOr45k?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

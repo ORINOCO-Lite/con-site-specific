@@ -11,7 +11,7 @@ attributes:
   value: 2023-12
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/eVFvvrmi_Sw
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/eVFvvrmi_Sw?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

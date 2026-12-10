@@ -12,7 +12,7 @@ assertions:
   confidence: certain
   captured: '2026-11-05'
 - path: /attributes/3/value
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/5R-lFlFBciE
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/5R-lFlFBciE?tab=local
   kind: registry
   source: https://datasets.datalad.org/centerforopenneuroscience/contube/videos/videos.tsv
   locator: video_id 5R-lFlFBciE, published 2017-09-01, channel Brain Intensive

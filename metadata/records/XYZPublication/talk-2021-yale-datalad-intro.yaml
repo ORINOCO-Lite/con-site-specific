@@ -24,7 +24,7 @@ attributes:
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2021-yale-datalad-intro.pdf
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/pVrjRRrmKbY
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/pVrjRRrmKbY?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

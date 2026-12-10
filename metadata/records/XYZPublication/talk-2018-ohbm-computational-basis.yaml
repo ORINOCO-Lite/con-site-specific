@@ -13,7 +13,7 @@ attributes:
   value: 'OHBM 2018 Educational Course: Hands on reproducible brain imaging, Singapore'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/2Qm4krjaSfM
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/2Qm4krjaSfM?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type
