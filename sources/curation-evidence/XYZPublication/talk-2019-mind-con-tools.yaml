@@ -12,7 +12,7 @@ assertions:
   confidence: certain
   captured: '2026-11-05'
 - path: /attributes/3/value
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/Ao9ZIce7yn4
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/Ao9ZIce7yn4?tab=local
   kind: registry
   source: https://datasets.datalad.org/centerforopenneuroscience/contube/videos/videos.tsv
   locator: video_id Ao9ZIce7yn4, published 2020-03-03, channel MIND Summer School

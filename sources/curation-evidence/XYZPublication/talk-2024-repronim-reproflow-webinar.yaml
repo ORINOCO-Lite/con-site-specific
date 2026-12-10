@@ -13,7 +13,7 @@ assertions:
   confidence: approximate
   captured: '2026-10-17'
 - path: /attributes/2/value
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/SZ96Q6pwJzQ
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/SZ96Q6pwJzQ?tab=local
   kind: registry
   source: https://datasets.datalad.org/centerforopenneuroscience/contube/videos/videos.tsv
   locator: video_id SZ96Q6pwJzQ, published 2024-06-16, channel ReproNim

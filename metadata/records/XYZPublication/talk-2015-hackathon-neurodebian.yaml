@@ -18,7 +18,7 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2015-hackathon-neurodebian.pdf
 - predicate: schema:video
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/Qxtco8tupdo
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/Qxtco8tupdo?tab=local
   schema_type: dlthings:AttributeSpecification
 characterized_by:
 - object: bibo:Slideshow

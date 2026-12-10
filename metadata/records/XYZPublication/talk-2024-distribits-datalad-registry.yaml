@@ -17,7 +17,7 @@ attributes:
   value: 'distribits 2024'
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/_McJ1BtLsiQ
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/_McJ1BtLsiQ?tab=local
 characterized_by:
 - object: bibo:Slideshow
   predicate: dcterms:type

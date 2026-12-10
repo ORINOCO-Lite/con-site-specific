@@ -15,7 +15,7 @@ attributes:
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2026-repronim-YODA-BIDS-webinar.html
   schema_type: dlthings:AttributeSpecification
 - predicate: schema:video
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/1XbTbJ_P2x0
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/1XbTbJ_P2x0?tab=local
   schema_type: dlthings:AttributeSpecification
 characterized_by:
 - object: bibo:Slideshow

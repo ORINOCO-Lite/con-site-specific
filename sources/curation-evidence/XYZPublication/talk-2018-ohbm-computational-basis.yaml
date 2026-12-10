@@ -12,7 +12,7 @@ assertions:
   confidence: certain
   captured: '2026-11-10'
 - path: /attributes/1/value
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/2Qm4krjaSfM
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/2Qm4krjaSfM?tab=local
   kind: registry
   source: https://datasets.datalad.org/centerforopenneuroscience/contube/videos/videos.tsv
   locator: video_id 2Qm4krjaSfM

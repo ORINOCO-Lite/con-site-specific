@@ -19,7 +19,7 @@ attributes:
   value: https://datasets.datalad.org/centerforopenneuroscience/talks/2020-repronim-containers-webinar.pdf
 - predicate: schema:video
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/#/video/ix3lC6HGo-Q
+  value: https://tube.centerforopenneuroscience.org/web/index.html#/video/ix3lC6HGo-Q?tab=local
 - predicate: dcterms:source
   schema_type: dlthings:AttributeSpecification
   value: https://docs.google.com/presentation/d/1NvjpsrbDHz_9WivvYICTh2U8Xak8TFk5nyWLiCdrHAU

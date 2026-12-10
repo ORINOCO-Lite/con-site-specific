@@ -3,7 +3,7 @@ alternate_of:
 attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
-  value: https://datasets.datalad.org/centerforopenneuroscience/contube/web/
+  value: https://tube.centerforopenneuroscience.org/web/
 - predicate: skos:prefLabel
   schema_type: dlthings:AttributeSpecification
   value: ConTube web UI
