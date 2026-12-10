@@ -35,6 +35,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlsplit
 
 try:
     import yaml
@@ -121,6 +122,8 @@ RULE = {
                 "tools/sync_descriptions.py, never the two separately"),
     "link": ("an `xyzrins:` link in `dlthings:description_html` must name a "
              "record in this store; each site resolves it to its own URL"),
+    "profile": ("a person identifier names its issuer in `creator` and appears once; "
+                "an ORCID uses schema_type xyzri:ORCID with creator ror:04fa4r544"),
     "pointer": "an evidence `path` must resolve in the record it names",
     "iso": "at_time must be W3CISO8601: YYYY, YYYY-MM, YYYY-MM-DD, or a full timestamp",
     "role": "a role must be an IRI (prefix:local), not a bare word",
@@ -248,13 +251,65 @@ def label_problems(doc):
         pred = attr.get("predicate")
         if pred == "skos:prefLabel":
             slot = "display_label" if "display_label" in doc else "title"
-        elif pred in COPY_SLOTS:
+        elif isinstance(pred, str) and pred in COPY_SLOTS:
             slot = COPY_SLOTS[pred]
         else:
             continue
         if attr.get("value") != doc.get(slot):
             yield (f"/attributes/{n} {pred} is {attr.get('value')!r}, "
                    f"`{slot}` is {doc.get(slot)!r} -- {RULE['copy']}")
+
+
+ORCID = ("xyzri:ORCID", "ror:04fa4r544")
+GITHUB_CREATOR = "rrid:SCR_002630"
+SCHOLAR_CREATOR = "rrid:SCR_008878"
+PROFILE_ISSUERS = {
+    "fosstodon.org": "http://www.wikidata.org/entity/Q115223367",
+    "github.com": GITHUB_CREATOR,
+    "orcid.org": ORCID[1],
+    "scholar.google.com": SCHOLAR_CREATOR,
+}
+LEGACY_PROFILE = {
+    "dlthings:orcid": f"an `identifiers` entry with schema_type: {ORCID[0]}, creator: {ORCID[1]}",
+    "dlthings:github": f"an `identifiers` entry with creator: {GITHUB_CREATOR} and the bare handle",
+    "dlthings:scholar": f"an `identifiers` entry with creator: {SCHOLAR_CREATOR}",
+    "dlthings:home_page": "a foaf:homepage attribute",
+}
+
+
+def profile_problems(doc):
+    """Find legacy profile attributes and missing or duplicate identifiers."""
+    attributes = doc.get("attributes")
+    if isinstance(attributes, list):
+        for n, attr in enumerate(attributes):
+            pred = attr.get("predicate") if isinstance(attr, dict) else None
+            if isinstance(pred, str) and pred in LEGACY_PROFILE:
+                yield f"/attributes/{n}: replace {pred} with {LEGACY_PROFILE[pred]}"
+            elif pred == "foaf:account" and isinstance(attr.get("value"), str):
+                try:
+                    host = urlsplit(attr["value"]).hostname or ""
+                except ValueError:
+                    continue
+                issuer = PROFILE_ISSUERS.get(host.removeprefix("www."))
+                if issuer:
+                    yield f"/attributes/{n}: store this profile under `identifiers` with creator: {issuer}"
+
+    identifiers = doc.get("identifiers")
+    if not isinstance(identifiers, list):
+        return
+    seen = set()
+    for n, ident in enumerate(identifiers):
+        if not isinstance(ident, dict):
+            continue
+        kind, creator = ident.get("schema_type"), ident.get("creator")
+        notation = ident.get("notation")
+        if isinstance(notation, str) and creator in (ORCID[1], GITHUB_CREATOR):
+            notation = notation.casefold()
+        key = (str(creator), str(notation))
+        if (not isinstance(creator, str) or not creator.strip()
+                or key in seen or (kind == ORCID[0]) != (creator == ORCID[1])):
+            yield f"/identifiers/{n} -- {RULE['profile']}"
+        seen.add(key)
 
 
 # A record with both a marked-up and a plain description used to carry two
@@ -343,6 +398,10 @@ def main():
 
         for msg in label_problems(doc):
             fails.append((path, msg))
+
+        if doc.get("schema_type") == "xyzri:XYZPerson":
+            for msg in profile_problems(doc):
+                fails.append((path, msg))
 
         markup = description_html(doc)
         if (isinstance(markup, str) and doc.get("schema_type") in DERIVED_DESCRIPTION

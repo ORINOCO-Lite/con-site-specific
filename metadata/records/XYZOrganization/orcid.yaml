@@ -1,0 +1,7 @@
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://orcid.org/
+name: ORCID
+pid: ror:04fa4r544
+schema_type: xyzri:XYZOrganization

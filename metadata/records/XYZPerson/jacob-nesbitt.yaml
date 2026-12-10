@@ -2,9 +2,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: Senior R&D Engineer, Kitware
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/jjnesbitt
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Collaborators

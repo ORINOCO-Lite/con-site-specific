@@ -2,12 +2,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: Stanford University, Poldrack Lab
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/effigies
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0002-6533-164X
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Collaborators
@@ -28,7 +22,11 @@ family_name: Markiewicz
 formatted_name: Chris Markiewicz
 given_name: Chris
 identifiers:
-- notation: effigies
+- creator: ror:04fa4r544
+  notation: 0000-0002-6533-164X
+  schema_type: xyzri:ORCID
+- creator: rrid:SCR_002630
+  notation: effigies
   schema_type: dlthings:Identifier
 pid: xyzrins:persons/chris-markiewicz
 schema_type: xyzri:XYZPerson

@@ -11,6 +11,10 @@ attributes:
 description: Matthijs van der Meer's lab at Dartmouth, studying memory, decision making
   and their neural circuits.
 display_label: vandermeerlab
+identifiers:
+- creator: rrid:SCR_002630
+  notation: vandermeerlab
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:persons/matthijs-van-der-meer
   roles:

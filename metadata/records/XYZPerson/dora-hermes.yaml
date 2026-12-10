@@ -5,9 +5,6 @@ attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://www.mayo.edu/research/faculty/hermes-miller-dora-ph-d/bio-20471548
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/dorahermes
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Collaborators
