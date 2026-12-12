@@ -18,15 +18,19 @@ assertions:
     captured: "2026-10-31"
 
   - path: /invalidated_by/at_time
-    value: "2024-04-30"
+    value: "2029-04-30"
     bound: exact
     kind: registry
     source: https://api.reporter.nih.gov/v2/projects/search
-    locator: "project_end_date for 1R24MH117295-01A1"
-    quote: '"project_end_date": "2024-04-30T00:00:00"'
+    locator: "project_end_date for 5R24MH117295-08 (appl_id 11325089)"
+    quote: '"project_end_date": "2029-04-30T00:00:00"'
     note: >-
-      Planned end of the award period, from the funder's own record.  It
-      ends the funding, not the project, which is why it lives on the grant
-      and not as the project's `ended`.
+      End of the award period after its renewal: 2R24MH117295-06 (fiscal year
+      2024) and the years after it carry 2029-04-30, where the first five
+      budget years (1R24MH117295-01A1 to 5R24MH117295-05) carried 2024-04-30,
+      the date recorded here before.  The start, 2019-08-01, is the same in
+      all eight.  Ghosh (contact) and Halchenko remain the two PIs.  It ends
+      the funding, not the project, which is why it lives on the grant and
+      not as the project's `ended`.
     confidence: certain
-    captured: "2026-10-31"
+    captured: "2026-12-12"

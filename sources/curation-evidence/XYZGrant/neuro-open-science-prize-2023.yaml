@@ -1,0 +1,35 @@
+record: xyzrins:grants/neuro-open-science-prize-2023
+format: con-association-evidence-v1
+
+assertions:
+  - path: /generated_by/at_time
+    value: "2023"
+    bound: upper
+    artifact: record
+    kind: publication
+    source: https://github.com/bids-standard/bids-website
+    locator: docs/collaboration/acknowledgments.md at 3ef049309, "Prizes and applications"
+    quote: >-
+      In 2023 the Brain Imaging Data Structure (BIDS) Steering Committee won
+      the International $80,000 Neuro–Irv and Helga Cooper Foundation Open
+      Science Prize
+    note: >-
+      The BIDS website's own acknowledgments; data/grants.yml there lists it
+      as "2023 International Open Science Prize" from "The Neuro-Irv and Helga
+      Cooper Foundation".  Only the year is recorded.  The evidence of
+      xyzrins:publications/talk-2024-neuro-prize-bids quotes The Neuro's
+      announcement of the ceremony on 2023-11-30, which was not reachable to
+      re-read when this record was written.  That Yaroslav Halchenko received
+      the prize for the committee is his own account (2026-12-12) and is what
+      the recording of that talk shows.
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /attributed_to/0/object
+    value: ror:05ghs6f64
+    kind: registry
+    source: https://api.ror.org/v2/organizations/05ghs6f64
+    locator: names
+    quote: '"Montreal Neurological Institute and Hospital" (ror_display), "The Neuro" (alias)'
+    confidence: certain
+    captured: "2026-12-12"

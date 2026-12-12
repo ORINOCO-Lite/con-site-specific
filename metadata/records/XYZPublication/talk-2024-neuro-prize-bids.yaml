@@ -25,6 +25,9 @@ generated_by:
 - at_time: '2023-11-30'
   object: xyzrins:projects/bids
   schema_type: dlthings:Generation
+influenced_by:
+- object: xyzrins:grants/neuro-open-science-prize-2023
+  schema_type: xyzri:XYZInfluence
 kind: bibo:Slideshow
 pid: xyzrins:publications/talk-2024-neuro-prize-bids
 schema_type: xyzri:XYZPublication
