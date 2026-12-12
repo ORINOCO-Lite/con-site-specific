@@ -1,0 +1,36 @@
+record: xyzrins:grants/bmbf-01gq1411
+format: con-association-evidence-v1
+
+assertions:
+  - path: /identifiers/0/notation
+    value: 01GQ1411
+    kind: publication
+    source: https://github.com/datalad/datalad
+    locator: README.md at 2a0fecc35, "Acknowledgements"
+    quote: >-
+      US-German collaboration in computational neuroscience (CRCNS) project
+      "DataGit: converging catalogues, warehouses, and deployment logistics
+      into a federated 'data distribution'" (Halchenko/Hanke), co-funded by
+      the US National Science Foundation (NSF 1429999) and the German Federal
+      Ministry of Education and Research (BMBF 01GQ1411).
+    note: >-
+      DataLad's own acknowledgements pair this BMBF award with NSF 1429999, give
+      the project title used here and name Hanke among its PIs.  The Dartmouth
+      PI of the NSF award is recorded on that award; that Hanke is the PI of
+      the German award is read from this pairing, not from BMBF's catalogue.
+      The award period is left out: foerderportal.bund.de was not reachable
+      when this was written, so there is no date to back.
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /attributed_to/0/object
+    value: ror:04pz7b180
+    kind: registry
+    source: https://api.ror.org/v2/organizations/04pz7b180
+    locator: names
+    quote: '"BMBF" (acronym), "Federal Ministry of Education and Research" (alias)'
+    note: >-
+      ROR's record of the ministry, since renamed (ror_display
+      "Bundesministerium für Forschung, Technologie und Raumfahrt").
+    confidence: certain
+    captured: "2026-12-12"

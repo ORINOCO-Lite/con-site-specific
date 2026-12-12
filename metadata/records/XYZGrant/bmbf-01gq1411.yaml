@@ -1,0 +1,21 @@
+attributed_to:
+- object: ror:04pz7b180
+  roles:
+  - marcrel:fnd
+  schema_type: dlthings:Attribution
+- description: PI on the German side.
+  object: xyzrins:persons/michael-hanke
+  roles:
+  - obo:NCIT_C19924
+  schema_type: dlthings:Attribution
+description: BMBF award for the German side of the US-German CRCNS project DataGit, which
+  started DataLad, with Michael Hanke as PI. NSF 1429999 is the US side. Its award
+  period is not recorded here.
+identifiers:
+- notation: 01GQ1411
+  schema_type: dlthings:Identifier
+pid: xyzrins:grants/bmbf-01gq1411
+schema_type: xyzri:XYZGrant
+short_name: 01GQ1411
+title: 'DataGit: converging catalogues, warehouses, and deployment logistics into a federated
+  ''data distribution'''
