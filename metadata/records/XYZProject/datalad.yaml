@@ -123,6 +123,14 @@ influenced_by:
   roles:
   - xyzrins:entity-roles/95aaecaf-895c-4c28-939f-26a1ec1b9356
   schema_type: xyzri:XYZInfluence
+- object: xyzrins:grants/bmbf-01gq1905
+  roles:
+  - FRAPO:Funding
+  schema_type: xyzri:XYZInfluence
+- object: xyzrins:grants/bmbf-01gq1411
+  roles:
+  - FRAPO:Funding
+  schema_type: xyzri:XYZInfluence
 part_of:
 - xyzrins:.
 pid: xyzrins:projects/datalad

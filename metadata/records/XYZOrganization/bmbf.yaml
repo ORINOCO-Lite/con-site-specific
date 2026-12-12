@@ -1,0 +1,25 @@
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://www.bmbf.de
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: Bundesministerium für Bildung und Forschung
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: Federal Ministry of Research, Technology and Space
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: Bundesministerium für Forschung, Technologie und Raumfahrt
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: BMFTR
+description: German federal ministry that funds research, and the German side of the
+  US-German CRCNS program. It is named here as it was when it made the awards recorded
+  here; ROR now lists it as the Federal Ministry of Research, Technology and Space
+  (BMFTR).
+display_label: BMBF
+name: Federal Ministry of Education and Research
+pid: ror:04pz7b180
+schema_type: xyzri:XYZOrganization
+short_name: BMBF

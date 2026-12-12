@@ -1,0 +1,21 @@
+attributed_to:
+- object: ror:04pz7b180
+  roles:
+  - marcrel:fnd
+  schema_type: dlthings:Attribution
+- description: PI on the German side.
+  object: xyzrins:persons/michael-hanke
+  roles:
+  - obo:NCIT_C19924
+  schema_type: dlthings:Attribution
+description: BMBF award for the German side of the second US-German CRCNS Data Sharing project
+  on DataLad, with Michael Hanke as PI. NSF 1912266 is the US side. Its award period
+  is not recorded here.
+identifiers:
+- notation: 01GQ1905
+  schema_type: dlthings:Identifier
+pid: xyzrins:grants/bmbf-01gq1905
+schema_type: xyzri:XYZGrant
+short_name: 01GQ1905
+title: DataLad - a decentralized system for integrated discovery, management, and publication
+  of digital objects of science

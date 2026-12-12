@@ -43,3 +43,31 @@ assertions:
       First Adina Wagner commit; 429 in all.
     confidence: certain
     captured: "2026-10-29"
+
+  - path: /influenced_by/6/object
+    value: xyzrins:grants/bmbf-01gq1905
+    kind: publication
+    source: https://github.com/datalad/datalad.org
+    locator: content/pages/index.html at 57c5090bc, "Supporting DataLad"
+    quote: >-
+      DataLad development is funded as a US-German project on collaborative
+      research, with primary funding from the US National Science Foundation
+      (NSF 1912266, NSF 1429999) and the German Federal Ministry of Education
+      and Research (BMBF 01GQ1905, BMBF 01GQ1411).
+    note: The funding statement on www.datalad.org.
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /influenced_by/7/object
+    value: xyzrins:grants/bmbf-01gq1411
+    kind: publication
+    source: https://github.com/datalad/datalad.org
+    locator: content/pages/index.html at 57c5090bc, "Supporting DataLad"
+    quote: >-
+      DataLad development is funded as a US-German project on collaborative
+      research, with primary funding from the US National Science Foundation
+      (NSF 1912266, NSF 1429999) and the German Federal Ministry of Education
+      and Research (BMBF 01GQ1905, BMBF 01GQ1411).
+    note: The funding statement on www.datalad.org.
+    confidence: certain
+    captured: "2026-12-12"
