@@ -131,3 +131,42 @@ assertions:
       First Franco Pestilli commit; 11 in all.
     confidence: certain
     captured: "2026-10-29"
+
+  - path: /influenced_by/1/object
+    value: xyzrins:grants/neuro-open-science-prize-2023
+    kind: publication
+    source: https://github.com/bids-standard/bids-website
+    locator: data/grants.yml at 3ef049309, shown at https://bids.neuroimaging.io/collaboration/acknowledgments.html
+    quote: "source: The Neuro-Irv and Helga Cooper Foundation; contribution: 2023 International Open Science Prize"
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /influenced_by/2/object
+    value: xyzrins:grants/nih-dandi
+    kind: publication
+    source: https://github.com/bids-standard/bids-website
+    locator: data/grants.yml at 3ef049309, shown at https://bids.neuroimaging.io/collaboration/acknowledgments.html
+    quote: "source: NIMH 1R24MH117295; contribution: DANDI archive contributed development of Microscopy BEP"
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /influenced_by/3/object
+    value: xyzrins:grants/nih-repronim
+    kind: publication
+    source: https://github.com/bids-standard/bids-website
+    locator: data/grants.yml at 3ef049309, shown at https://bids.neuroimaging.io/collaboration/acknowledgments.html
+    quote: "source: NIMH 2P41EB019936; contribution: ReproNim project contributed various enhancements and fixes"
+    confidence: certain
+    captured: "2026-12-12"
+
+  - path: /influenced_by/4/object
+    value: xyzrins:grants/nih-openneuro
+    kind: publication
+    source: https://github.com/bids-standard/bids-website
+    locator: data/grants.yml at 3ef049309, shown at https://bids.neuroimaging.io/collaboration/acknowledgments.html
+    quote: "source: NIMH MH117179; contribution: OpenNeuro archive contributed various enhancements and fixes"
+    note: >-
+      The listing links the first award period (project-details/10145071);
+      the record here is the same project in its renewal, 2R24MH117179-06.
+    confidence: certain
+    captured: "2026-12-12"

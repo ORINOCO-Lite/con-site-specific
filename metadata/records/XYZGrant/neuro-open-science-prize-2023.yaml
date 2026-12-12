@@ -1,0 +1,30 @@
+attributed_to:
+- object: ror:05ghs6f64
+  roles:
+  - marcrel:fnd
+  schema_type: dlthings:Attribution
+- object: xyzrins:organizations/irv-and-helga-cooper-foundation
+  roles:
+  - marcrel:fnd
+  schema_type: dlthings:Attribution
+- description: Received the prize on behalf of the BIDS Steering Committee, of which
+    he was a member.
+  object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - xyzrins:agent-roles/steering-committee-member
+  schema_type: dlthings:Attribution
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://www.mcgill.ca/neuro/open-science/open-science-awards-and-prizes/neuro-irv-and-helga-cooper-foundation-open-science-prizes/awardees
+description: International Open Science Prize of 80,000 dollars, which the BIDS Steering
+  Committee won in 2023 for the Brain Imaging Data Structure. Yaroslav Halchenko received
+  it for the committee at the Open Science in Action Symposium at The Neuro. A prize,
+  not a grant, so it has no award number.
+generated_by:
+  at_time: '2023'
+  schema_type: dlthings:Generation
+pid: xyzrins:grants/neuro-open-science-prize-2023
+schema_type: xyzri:XYZGrant
+short_name: 2023 International Open Science Prize
+title: The Neuro - Irv and Helga Cooper Foundation International Open Science Prize

@@ -1,0 +1,18 @@
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://www.mcgill.ca/neuro/
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: Montreal Neurological Institute-Hospital
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: MNI
+description: Neuroscience research institute and hospital of McGill University in
+  Montreal, which declared itself an open science institute and awards the Neuro -
+  Irv and Helga Cooper Foundation Open Science Prizes.
+display_label: The Neuro
+name: Montreal Neurological Institute and Hospital
+pid: ror:05ghs6f64
+schema_type: xyzri:XYZOrganization
+short_name: The Neuro
