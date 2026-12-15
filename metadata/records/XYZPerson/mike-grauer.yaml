@@ -2,9 +2,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: Technical Leader, Kitware
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/mgrauer
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus Collaborators

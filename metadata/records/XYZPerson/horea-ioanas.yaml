@@ -29,15 +29,9 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/TheChymera
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/TheChymera
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/horeachristian
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0001-7037-2449
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus
@@ -60,8 +54,9 @@ family_name: Ioanas
 formatted_name: Horea-Ioan Ioanas
 given_name: Horea-Ioan
 identifiers:
-- notation: TheChymera
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0001-7037-2449
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: TheChymera
   schema_type: dlthings:Identifier

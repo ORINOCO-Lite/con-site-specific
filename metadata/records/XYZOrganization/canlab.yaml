@@ -11,6 +11,10 @@ attributes:
 description: Tor Wager's lab at Dartmouth, studying the neuroscience of pain, emotion
   and their regulation.
 display_label: CANlab
+identifiers:
+- creator: rrid:SCR_002630
+  notation: canlab
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:persons/tor-wager
   roles:

@@ -23,15 +23,9 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/vmdocua
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/vmdocua
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/vadim-melnik
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0009-0007-3981-0798
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Centroids
@@ -40,7 +34,7 @@ attributes:
   value: External consultant working on <a href="xyzrins:projects/reprostim">ReproStim</a>,
     <a href="https://github.com/ReproNim/repromon">ReproMon</a>, <a href="https://github.com/con/noisseur">con/noisseur</a>,
     events collection/timing projects and cosmic harmony.
-- predicate: dlthings:home_page
+- predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: https://www.docsultant.com
 delegated_by:
@@ -55,8 +49,9 @@ family_name: Melnik
 formatted_name: Vadim Melnik
 given_name: Vadim
 identifiers:
-- notation: vmdocua
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0009-0007-3981-0798
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: vmdocua
   schema_type: dlthings:Identifier

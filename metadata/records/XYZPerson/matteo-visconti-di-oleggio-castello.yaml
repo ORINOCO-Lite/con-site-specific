@@ -26,15 +26,9 @@ attributes:
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://twitter.com/MatteoVdOC
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/mvdoc
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/matteovisconti
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0001-7931-5272
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus
@@ -57,8 +51,9 @@ family_name: Visconti di Oleggio Castello
 formatted_name: Matteo Visconti di Oleggio Castello
 given_name: Matteo
 identifiers:
-- notation: mvdoc
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0001-7931-5272
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: mvdoc
   schema_type: dlthings:Identifier

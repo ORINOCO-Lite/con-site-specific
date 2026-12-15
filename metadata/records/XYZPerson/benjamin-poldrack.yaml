@@ -14,12 +14,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: INM-7, Research Centre Julich, Germany
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/bpoldrack
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0001-7628-0801
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus Collaborators
@@ -41,8 +35,9 @@ family_name: Poldrack
 formatted_name: Benjamin Poldrack
 given_name: Benjamin
 identifiers:
-- notation: bpoldrack
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0001-7628-0801
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: bpoldrack
   schema_type: dlthings:Identifier
