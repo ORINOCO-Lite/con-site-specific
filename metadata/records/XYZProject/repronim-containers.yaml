@@ -42,7 +42,9 @@ attributes:
     by <a href="xyzrins:projects/heudiconv">HeuDiConv</a> and the broader <a href="http://repronim.org">ReproNim</a>
     ecosystem — and exposes them via the <code>///repronim/containers</code> DataLad dataset
     path, making it trivial to pin and share exact software environments alongside data
-    and workflows. </p>
+    and workflows. Included as a subdataset, it becomes a building block of research
+    objects that follow the <a href="xyzrins:projects/stamped-principles">STAMPED</a>
+    principles. </p>
 - predicate: dlthings:section
   schema_type: dlthings:AttributeSpecification
   value: Software
@@ -54,10 +56,11 @@ attributes:
   value: width:400px;padding-right:10px;margin-top:0em;
 description: ReproNim/containers is a DataLad dataset providing a ready-to-use "distribution"
   of containerized neuroimaging environments (Singularity images) for reproducible analysis.
-  It collects a curated set of containers — including those used by HeuDiConv and the
-  broader ReproNim ecosystem — and exposes them via the ///repronim/containers DataLad
-  dataset path, making it trivial to pin and share exact software environments alongside
-  data and workflows.
+  It collects a curated set of containers — including those used by HeuDiConv and the broader
+  ReproNim ecosystem — and exposes them via the ///repronim/containers DataLad dataset path,
+  making it trivial to pin and share exact software environments alongside data and workflows.
+  Included as a subdataset, it becomes a building block of research objects that follow the
+  STAMPED principles.
 influenced_by:
 - object: xyzrins:objectives/97ded4aa-108d-4b84-8195-d6076dce63ce
   roles:
