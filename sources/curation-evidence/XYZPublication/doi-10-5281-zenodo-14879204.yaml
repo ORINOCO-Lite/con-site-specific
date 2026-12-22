@@ -1,0 +1,26 @@
+record: xyzrins:publications/doi-10-5281-zenodo-14879204
+format: con-association-evidence-v1
+assertions:
+- path: /attributes/0/value
+  value: '2025-02-16'
+  kind: registry
+  source: https://zenodo.org/api/records/14879204
+  locator: Zenodo record 14879204, metadata.publication_date
+  note: The first and only version (concept DOI 10.5281/zenodo.14879203).
+  confidence: certain
+  captured: '2026-12-22'
+- path: /attributes/1/value
+  value: Tek Raj Chhetri; Yaroslav Halchenko; Dorota Jarecka; Puja Trivedi; Satrajit Ghosh;
+    Patrick Ray; Lydia Ng
+  kind: registry
+  source: https://zenodo.org/api/records/14879204
+  locator: Zenodo record 14879204, metadata.creators
+  confidence: certain
+  captured: '2026-12-22'
+- path: /attributes/2/value
+  value: https://zenodo.org/records/14879204
+  kind: registry
+  source: https://zenodo.org/api/records/14879204
+  locator: Zenodo record 14879204, links.self_html
+  confidence: certain
+  captured: '2026-12-22'

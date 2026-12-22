@@ -930,6 +930,22 @@ assertions:
     would_confirm: the Date header of the first message of that thread, in YOH's mail archive
     captured: "2026-12-01"
 
+  - path: /associated_with/48/started/at_time
+    value: "2025-02-16"
+    bound: upper
+    kind: publication
+    source: xyzrins:publications/doi-10-5281-zenodo-14879204
+    locator: Zenodo record 14879204, publication_date 2025-02-16 (created 2025-02-16T16:31:59Z)
+    quote: >-
+      Chhetri, Tek Raj; Halchenko, Yaroslav; Jarecka, Dorota; Trivedi, Puja;
+      Ghosh, Satrajit; Ray, Patrick; Ng, Lydia, "Dataset: Bridging the
+      Scientific Knowledge Gap and Reproducibility: A Survey of Provenance,
+      Assertion and Evidence Ontologies"
+    note: >-
+      YOH dates the collaboration to the publications Tek Raj led (2026-12-22).  The store holds two, both with him as first author: this dataset, and the paper it accompanies (xyzrins:publications/doi-10-1145-3701716-3715483, Companion Proceedings of the ACM on Web Conference 2025, published 2025-05-08).  The dataset is the older trace; its description cites the paper as "to appear".  Publication lags the work, so this is a loose upper bound.  No other work of his with YOH was found in Crossref, arXiv, OpenAlex or Zenodo; the NeuroSchema work together follows in 2026-10.
+    confidence: certain
+    captured: "2026-12-22"
+
 pending:
   - proposed_path: /associated_with/42/started/at_time
     proposed_value: "2008"

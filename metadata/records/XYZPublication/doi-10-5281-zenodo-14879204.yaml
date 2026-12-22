@@ -1,0 +1,39 @@
+attributed_to:
+- object: xyzrins:persons/tek-raj-chhetri
+  roles:
+  - marcrel:aut
+  schema_type: dlthings:Attribution
+- object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - marcrel:aut
+  schema_type: dlthings:Attribution
+- object: xyzrins:persons/dorota-jarecka
+  roles:
+  - marcrel:aut
+  schema_type: dlthings:Attribution
+- object: xyzrins:persons/satrajit-ghosh
+  roles:
+  - marcrel:aut
+  schema_type: dlthings:Attribution
+attributes:
+- predicate: dcterms:issued
+  schema_type: dlthings:AttributeSpecification
+  value: '2025-02-16'
+- predicate: bibo:authorList
+  schema_type: dlthings:AttributeSpecification
+  value: Tek Raj Chhetri; Yaroslav Halchenko; Dorota Jarecka; Puja Trivedi; Satrajit Ghosh;
+    Patrick Ray; Lydia Ng
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://zenodo.org/records/14879204
+characterized_by:
+- object: fabio:Dataset
+  predicate: dcterms:type
+identifiers:
+- notation: 10.5281/zenodo.14879204
+  schema_type: dlthings:DOI
+kind: fabio:Dataset
+pid: xyzrins:publications/doi-10-5281-zenodo-14879204
+schema_type: xyzri:XYZPublication
+title: 'Dataset: Bridging the Scientific Knowledge Gap and Reproducibility: A Survey of Provenance,
+  Assertion and Evidence Ontologies'

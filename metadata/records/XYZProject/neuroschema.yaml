@@ -1,0 +1,74 @@
+associated_with:
+- object: xyzrins:persons/tek-raj-chhetri
+  roles:
+  - marcrel:cre
+  - marcrel:led
+  schema_type: dlthings:Association
+  started:
+    at_time: '2026-10-25'
+    schema_type: dlthings:Start
+- object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+  started:
+    at_time: '2026-10-26'
+    schema_type: dlthings:Start
+- object: xyzrins:organizations/sensein
+  schema_type: dlthings:Association
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://neuroschema.org/
+- predicate: dlthings:code_repository
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/sensein/neuroschema
+- predicate: dlthings:section
+  schema_type: dlthings:AttributeSpecification
+  value: Standards
+- predicate: dlthings:anchor
+  schema_type: dlthings:AttributeSpecification
+  value: neuroschema
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: <a href="https://neuroschema.org/">NeuroSchema</a> is a curated catalog of neuroscience
+    ontologies, schemas, vocabularies and data standards, created and led by <a href="xyzrins:persons/tek-raj-chhetri">Tek
+    Raj Chhetri</a> of the <a href="xyzrins:organizations/sensein">Senseable Intelligence
+    Group</a> as a part of <a href="https://brainkb.org">BrainKB</a>. Entries are evaluated
+    automatically against the FAIR principles, ontology quality, maintenance and community
+    adoption, with the exact version evaluated and full provenance. Its ecosystem graph
+    places the standards in layers and research communities, using the knowledge graph
+    of the BBQS standards paper. We added the standards from our <a href="xyzrins:publications/poster-2025-sfn-data-standards">SfN
+    2025 poster</a> that the catalog lacked (NIfTI, Psych-DS, NIX, Neurobagel and NeuroBlueprint),
+    and contribute to its entries for <a href="xyzrins:projects/bids">BIDS</a> and <a
+    href="xyzrins:projects/nwb">NWB</a> and to the links among them.
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: <a href="https://neuroschema.org/">NeuroSchema</a> is a curated catalog of neuroscience
+    ontologies, schemas, vocabularies and data standards, created and led by <a href="xyzrins:persons/tek-raj-chhetri">Tek
+    Raj Chhetri</a> as a part of <a href="https://brainkb.org">BrainKB</a>. Entries are
+    evaluated automatically against the FAIR principles, ontology quality, maintenance
+    and community adoption, with the exact version evaluated and full provenance. We contribute
+    to the catalog by extending the entries for the standards we work on, such as <a href="xyzrins:projects/bids">BIDS</a>
+    and <a href="xyzrins:projects/nwb">NWB</a>, adding missing ones, such as NIfTI and Neurobagel,
+    and recording the links among them.
+description: NeuroSchema is a curated catalog of neuroscience ontologies, schemas, vocabularies
+  and data standards, created and led by Tek Raj Chhetri of the Senseable Intelligence Group
+  as a part of BrainKB. Entries are evaluated automatically against the FAIR principles, ontology
+  quality, maintenance and community adoption, with the exact version evaluated and full provenance.
+  Its ecosystem graph places the standards in layers and research communities, using the knowledge
+  graph of the BBQS standards paper. We added the standards from our SfN 2025 poster that
+  the catalog lacked (NIfTI, Psych-DS, NIX, Neurobagel and NeuroBlueprint), and contribute
+  to its entries for BIDS and NWB and to the links among them.
+influenced_by:
+- object: xyzrins:objectives/cross-standards-harmonization
+  roles:
+  - xyzrins:entity-roles/1160471a-9f8e-4379-85f2-351a2a36ef40
+  schema_type: xyzri:XYZInfluence
+pid: xyzrins:projects/neuroschema
+schema_type: xyzri:XYZProject
+short_name: NeuroSchema
+started:
+  at_time: '2026-10-25'
+  schema_type: dlthings:Start
+title: NeuroSchema

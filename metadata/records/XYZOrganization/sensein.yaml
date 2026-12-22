@@ -8,8 +8,8 @@ attributes:
 - predicate: skos:prefLabel
   schema_type: dlthings:AttributeSpecification
   value: Senseable Intelligence Group
-description: Research group at the McGovern Institute for Brain Research, MIT, working
-  on sensing, machine learning and open neuroscience infrastructure.
+description: Satrajit Ghosh's research group at the McGovern Institute for Brain Research,
+  MIT, working on neuroimaging, speech, machine learning and open neuroscience infrastructure.
 display_label: Senseable Intelligence Group
 influenced_by:
 - object: xyzrins:persons/satrajit-ghosh
@@ -17,6 +17,8 @@ influenced_by:
   - marcrel:led
   schema_type: xyzri:XYZInfluence
 name: Senseable Intelligence Group
+part_of:
+- ror:042nb2s44
 pid: xyzrins:organizations/sensein
 schema_type: xyzri:XYZOrganization
 short_name: SenseIn
