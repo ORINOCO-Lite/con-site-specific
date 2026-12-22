@@ -1,0 +1,48 @@
+attributes:
+- predicate: dlthings:tier
+  schema_type: dlthings:AttributeSpecification
+  value: Collaborators
+- predicate: dlthings:position
+  schema_type: dlthings:AttributeSpecification
+  value: Postdoctoral Associate, Massachusetts Institute of Technology
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://tekrajchhetri.com/
+- predicate: dlthings:github
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/tekrajchhetri
+- predicate: foaf:account
+  schema_type: dlthings:AttributeSpecification
+  value: https://www.linkedin.com/in/tekrajchhetri/
+- predicate: foaf:account
+  schema_type: dlthings:AttributeSpecification
+  value: https://x.com/TekRaj_14
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: Postdoctoral Associate in Satrajit Ghosh's <a href="xyzrins:organizations/sensein">Senseable
+    Intelligence Group</a> at MIT, with a Ph.D. in Computer Science from the University of Innsbruck,
+    working on knowledge graphs, AI and open science. The creator and maintainer of <a href="xyzrins:projects/neuroschema">NeuroSchema</a>,
+    a catalog of neuroscience ontologies, schemas and data standards to which we contribute,
+    and the lead author of our joint <a href="https://doi.org/10.1145/3701716.3715483">survey
+    of provenance, assertion and evidence ontologies</a>.
+delegated_by:
+- object: xyzrins:organizations/sensein
+  roles:
+  - xyzrins:agent-roles/7f9ac7fa-6f5a-4651-88aa-914689eb4e87
+  schema_type: dlthings:Delegation
+description: Postdoctoral Associate in Satrajit Ghosh's Senseable Intelligence Group at MIT,
+  with a Ph.D. in Computer Science from the University of Innsbruck, working on knowledge
+  graphs, AI and open science. The creator and maintainer of NeuroSchema, a catalog of neuroscience
+  ontologies, schemas and data standards to which we contribute, and the lead author of our
+  joint survey of provenance, assertion and evidence ontologies.
+family_name: Chhetri
+given_name: Tek Raj
+identifiers:
+- creator: ror:04fa4r544
+  notation: 0000-0002-3905-7878
+  schema_type: xyzri:ORCID
+- creator: rrid:SCR_002630
+  notation: tekrajchhetri
+  schema_type: dlthings:Identifier
+pid: xyzrins:persons/tek-raj-chhetri
+schema_type: xyzri:XYZPerson

@@ -1,0 +1,39 @@
+record: xyzrins:projects/neuroschema
+format: con-association-evidence-v1
+
+assertions:
+  - path: /started/at_time
+    value: "2026-10-25"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/tekrajchhetri/neuroschema
+    locator: fa6be7b
+    quote: 'Initial NeuroSchema site: catalog, FAIR evaluation, provenance, Git submissions'
+    note: >-
+      The oldest commit in the repository, by Tek Raj Chhetri; it already carries a catalog, so the work began before it.
+    confidence: certain
+    captured: "2026-12-22"
+
+  - path: /associated_with/0/started/at_time
+    value: "2026-10-25"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/tekrajchhetri/neuroschema
+    locator: fa6be7b
+    quote: 'Initial NeuroSchema site: catalog, FAIR evaluation, provenance, Git submissions'
+    note: >-
+      His first commit is the repository's first.  site.config.json names him "Creator & maintainer"; counted from a clone with `git shortlog -sne HEAD`, 95 of its 100 commits are his, under four identities (Tek Raj Chhetri, tekrajchhetri, and tekraj-code twice).
+    confidence: certain
+    captured: "2026-12-22"
+
+  - path: /associated_with/1/started/at_time
+    value: "2026-10-26"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/tekrajchhetri/neuroschema
+    locator: 5d50fa7
+    quote: 'Catalog: BIDS v1.11 schema details, BIDS cross-links, NWB modules, five new standards'
+    note: >-
+      The first commit of pull request 3 (merged 2026-10-27, c1c7879), opened from YOH's yarikoptic-gitmate account.  The commit is authored as "Claude", so `git log --author` does not find him; data/catalog.json credits the entries to him by name ({"github": "yarikoptic", "name": "Yaroslav Halchenko", "role": "updated", "date": "2026-10-27", "pr": 3}), 5 entries added and 6 updated in all.  A later contribution is pull request 26 (8b82315, 2026-12-22).
+    confidence: certain
+    captured: "2026-12-22"
