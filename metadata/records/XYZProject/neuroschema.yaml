@@ -1,0 +1,54 @@
+associated_with:
+- object: xyzrins:organizations/sensein
+  schema_type: dlthings:Association
+- object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+  started:
+    at_time: '2026-10-26'
+    schema_type: dlthings:Start
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://neuroschema.org
+- predicate: dlthings:code_repository
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/sensein/neuroschema
+- predicate: dlthings:description_html
+  schema_type: dlthings:AttributeSpecification
+  value: <p> <a href="https://neuroschema.org">NeuroSchema</a> is a curated catalog
+    of neuroscience ontologies, schemas, vocabularies and data standards, run by the
+    <a href="xyzrins:organizations/sensein">Senseable Intelligence Group</a>. Every
+    entry is evaluated automatically against the FAIR principles, maintenance and
+    community adoption, recording the exact version evaluated and where each fact came
+    from. Its ecosystem graph places the standards in layers and research communities,
+    using the knowledge graph of the BBQS standards paper. We added the standards from
+    our <a href="xyzrins:publications/poster-2025-sfn-data-standards">SfN 2025 poster</a>
+    that the catalog lacked (NIfTI, Psych-DS, NIX, Neurobagel and NeuroBlueprint) and
+    contribute to its entries for BIDS and NWB. </p>
+- predicate: dlthings:section
+  schema_type: dlthings:AttributeSpecification
+  value: Standards
+- predicate: dlthings:anchor
+  schema_type: dlthings:AttributeSpecification
+  value: neuroschema
+description: NeuroSchema is a curated catalog of neuroscience ontologies, schemas, vocabularies
+  and data standards, run by the Senseable Intelligence Group. Every entry is evaluated automatically
+  against the FAIR principles, maintenance and community adoption, recording the exact version
+  evaluated and where each fact came from. Its ecosystem graph places the standards in layers
+  and research communities, using the knowledge graph of the BBQS standards paper. We added
+  the standards from our SfN 2025 poster that the catalog lacked (NIfTI, Psych-DS, NIX, Neurobagel
+  and NeuroBlueprint) and contribute to its entries for BIDS and NWB.
+influenced_by:
+- object: xyzrins:objectives/cross-standards-harmonization
+  roles:
+  - xyzrins:entity-roles/1160471a-9f8e-4379-85f2-351a2a36ef40
+  schema_type: xyzri:XYZInfluence
+pid: xyzrins:projects/neuroschema
+schema_type: xyzri:XYZProject
+short_name: NeuroSchema
+started:
+  at_time: '2026-10-25'
+  schema_type: dlthings:Start
+title: NeuroSchema
