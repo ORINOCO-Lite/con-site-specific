@@ -23,9 +23,6 @@ attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
   value: http://haxbylab.dartmouth.edu/ppl/jason.html
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/jgors
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Emeritus
@@ -44,8 +41,6 @@ family_name: Gors
 formatted_name: Jason Gors
 given_name: Jason
 identifiers:
-- notation: jgors
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: jgors
   schema_type: dlthings:Identifier

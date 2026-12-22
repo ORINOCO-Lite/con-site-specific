@@ -20,9 +20,6 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:glalteva@gmail.com
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/glalteva
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://de.linkedin.com/in/galteva
@@ -54,8 +51,6 @@ family_name: Alteva
 formatted_name: Gergana Alteva
 given_name: Gergana
 identifiers:
-- notation: glalteva
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: glalteva
   schema_type: dlthings:Identifier

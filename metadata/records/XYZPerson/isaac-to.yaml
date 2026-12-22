@@ -20,15 +20,9 @@ attributes:
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:Isaac.C.To@dartmouth.edu
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/candleindark
 - predicate: foaf:account
   schema_type: dlthings:AttributeSpecification
   value: https://www.linkedin.com/in/candleindark/
-- predicate: dlthings:orcid
-  schema_type: dlthings:AttributeSpecification
-  value: https://orcid.org/0000-0002-4740-0824
 - predicate: dlthings:tier
   schema_type: dlthings:AttributeSpecification
   value: Centroids
@@ -50,8 +44,9 @@ family_name: To
 formatted_name: Isaac To
 given_name: Isaac
 identifiers:
-- notation: candleindark
-  schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0002-4740-0824
+  schema_type: xyzri:ORCID
 - creator: rrid:SCR_002630
   notation: candleindark
   schema_type: dlthings:Identifier

@@ -17,9 +17,6 @@ attributes:
 - predicate: dlthings:position
   schema_type: dlthings:AttributeSpecification
   value: Dartmouth College
-- predicate: dlthings:github
-  schema_type: dlthings:AttributeSpecification
-  value: https://github.com/chrispycheng
 - predicate: vcard:hasEmail
   schema_type: dlthings:AttributeSpecification
   value: mailto:christopher.p.cheng.21@dartmouth.edu
@@ -49,8 +46,6 @@ family_name: Cheng
 formatted_name: Chris Cheng
 given_name: Chris
 identifiers:
-- notation: chrispycheng
-  schema_type: dlthings:Identifier
 - creator: rrid:SCR_002630
   notation: chrispycheng
   schema_type: dlthings:Identifier
