@@ -15,6 +15,12 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: 'Forschungszentrum Jülich: a German national research centre, and home of the
     INM-7 Psychoinformatics group.'
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: facility
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 description: 'Forschungszentrum Jülich: a German national research centre, and home of
   the INM-7 Psychoinformatics group.'
 display_label: Research Centre Jülich

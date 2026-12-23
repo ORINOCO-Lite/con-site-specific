@@ -5,6 +5,12 @@ attributes:
 - predicate: skos:altLabel
   schema_type: dlthings:AttributeSpecification
   value: National Science Foundation
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: government
 display_label: NSF
 name: National Science Foundation
 pid: ror:021nxhr62
