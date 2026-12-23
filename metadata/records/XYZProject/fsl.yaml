@@ -17,6 +17,10 @@ attributes:
   value: FSL
 description: 'FMRIB Software Library: a comprehensive set of analysis tools for functional,
   structural and diffusion brain imaging data.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002823
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/fsl
 schema_type: xyzri:XYZProject
 short_name: FSL

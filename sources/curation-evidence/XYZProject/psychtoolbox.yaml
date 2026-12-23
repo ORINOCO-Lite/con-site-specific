@@ -1,0 +1,11 @@
+record: xyzrins:projects/psychtoolbox
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_002881
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_002881.json
+  locator: item.name and distributions.current[].uri
+  quote: Psychophysics Toolbox; http://psychtoolbox.org/
+  confidence: certain
+  captured: '2026-12-23'

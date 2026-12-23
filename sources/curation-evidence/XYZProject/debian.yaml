@@ -31,3 +31,12 @@ assertions:
       Where the fsl changelog bottoms out.  Upper bound for the same reasons.
     confidence: approximate
     captured: "2026-10-11"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_006638
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_006638.json
+    locator: item.name and distributions.current[].uri
+    quote: Debian; http://www.debian.org
+    confidence: certain
+    captured: '2026-12-23'

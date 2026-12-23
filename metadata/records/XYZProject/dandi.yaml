@@ -61,6 +61,9 @@ identifiers:
 - creator: xyzrins:projects/neuroschema
   notation: neuroschema:dandi
   schema_type: dlthings:Identifier
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_017571
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-dandi
   roles:

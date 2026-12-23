@@ -17,6 +17,10 @@ attributes:
   value: brainlife.io
 description: A free cloud platform for secure neuroscience data management, analysis and
   publication, running reproducible apps on shared computing resources.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_020940
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/brainlife-io
 schema_type: xyzri:XYZProject
 short_name: brainlife.io

@@ -31,6 +31,10 @@ attributes:
   value: https://github.com/scikit-learn/scikit-learn
 description: 'Machine learning in Python: classification, regression, clustering and model
   selection on top of NumPy and SciPy.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002577
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/scikit-learn
 schema_type: xyzri:XYZProject
 short_name: scikit-learn

@@ -20,6 +20,10 @@ attributes:
   value: https://github.com/incf-nidash/PyNIDM
 description: Python APIs and tools for working with NIDM documents -- the implementation
   side of the Neuroimaging Data Model.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_021022
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/pynidm
 schema_type: xyzri:XYZProject
 short_name: PyNIDM

@@ -39,6 +39,10 @@ description: datasets.datalad.org is the instance of the original DataLad distri
   and hosts some datasets directly. A single datalad install of its superdataset reaches all
   of them, which arguably makes it one of the largest hierarchies of nested git repositories
   out there.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_019089
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/87be5fa3-80fb-4221-8406-2ddd40fb1fd1
   roles:

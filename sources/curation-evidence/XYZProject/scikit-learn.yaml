@@ -30,3 +30,12 @@ assertions:
       is the distinction this record exists to make.
     confidence: certain
     captured: "2026-10-10"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_002577
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_002577.json
+    locator: item.name and distributions.current[].uri
+    quote: scikit-learn; http://scikit-learn.org/
+    confidence: certain
+    captured: '2026-12-23'

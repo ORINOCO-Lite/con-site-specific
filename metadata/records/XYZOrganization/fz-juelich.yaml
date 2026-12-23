@@ -26,6 +26,10 @@ description: 'Forschungszentrum Jülich: a German national research centre, and 
 display_label: Research Centre Jülich
 exact_mappings:
 - https://concepts.datalad.org/s/demo-research-information/ns/organizations/fzj
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_023416
+  schema_type: dlthings:Identifier
 name: Forschungszentrum Jülich
 pid: ror:02nv7yv05
 schema_type: xyzri:XYZOrganization

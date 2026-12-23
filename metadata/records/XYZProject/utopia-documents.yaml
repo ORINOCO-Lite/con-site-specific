@@ -17,6 +17,10 @@ attributes:
   value: Utopia Documents
 description: A PDF reader that links the static content of scientific articles to live
   online resources, data and annotations.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_001277
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/utopia-documents
 schema_type: xyzri:XYZProject
 short_name: Utopia Documents

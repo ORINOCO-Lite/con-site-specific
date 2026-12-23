@@ -11,6 +11,10 @@ display_label: ReproMan
 generated_by:
 - object: xyzrins:projects/repronim-trd3
   schema_type: dlthings:Generation
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_018468
+  schema_type: dlthings:Identifier
 kind: obo:IAO_0000010
 name: ReproMan
 pid: xyzrins:instruments/reproman

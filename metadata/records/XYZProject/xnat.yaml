@@ -20,6 +20,10 @@ attributes:
   value: https://github.com/NrgXnat/xnat
 description: 'An open platform for imaging-based research: archiving, managing and sharing
   imaging and related study data.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003048
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/xnat
 schema_type: xyzri:XYZProject
 short_name: XNAT

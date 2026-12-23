@@ -17,3 +17,11 @@ assertions:
       made for a person with neither.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_027826
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_027826.json
+    locator: item.name and distributions.current[].uri
+    quote: NiPoppy; https://nipoppy.readthedocs.io/en/stable/
+    confidence: certain
+    captured: '2026-12-23'

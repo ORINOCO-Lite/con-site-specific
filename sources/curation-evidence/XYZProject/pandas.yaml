@@ -1,0 +1,11 @@
+record: xyzrins:projects/pandas
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_018214
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_018214.json
+  locator: item.name and distributions.current[].uri
+  quote: Pandas; https://pandas.pydata.org
+  confidence: certain
+  captured: '2026-12-23'

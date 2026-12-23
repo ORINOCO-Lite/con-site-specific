@@ -22,6 +22,10 @@ attributes:
   value: funder
 description: Massachusetts Institute of Technology.
 display_label: MIT
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_000977
+  schema_type: dlthings:Identifier
 name: Massachusetts Institute of Technology
 pid: ror:042nb2s44
 schema_type: xyzri:XYZOrganization

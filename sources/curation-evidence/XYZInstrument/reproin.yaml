@@ -14,3 +14,11 @@ assertions:
       work already decided on.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_017184
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_017184.json
+    locator: item.name and distributions.current[].uri
+    quote: 'ReproIn: The ReproNim image input management system (featuring DataLad); http://www.nitrc.org/projects/reproin/'
+    confidence: certain
+    captured: '2026-12-23'

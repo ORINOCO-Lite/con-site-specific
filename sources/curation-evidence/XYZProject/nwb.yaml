@@ -17,3 +17,11 @@ assertions:
       Good enough to order a page by; not a founding date.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/1/notation
+    value: RRID:SCR_015242
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_015242.json
+    locator: item.name and distributions.current[].uri
+    quote: Neurodata Without Borders; http://nwb.org/nwb-neurophysiology/
+    confidence: certain
+    captured: '2026-12-23'

@@ -18,6 +18,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://github.com/open-cogsci/OpenSesame
 description: Graphical experiment builder for the social sciences.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002849
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/opensesame
 schema_type: xyzri:XYZProject
 short_name: opensesame

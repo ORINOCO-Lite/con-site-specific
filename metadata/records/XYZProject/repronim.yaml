@@ -48,6 +48,10 @@ attributes:
   value: Initiatives
 description: 'ReproNim: A Center for Reproducible Neuroimaging Computation. A P41 center
   building training, tools and standards so neuroimaging analyses can be reproduced.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_016001
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-repronim
   roles:

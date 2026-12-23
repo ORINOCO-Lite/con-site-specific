@@ -29,6 +29,10 @@ attributes:
   value: https://github.com/nipoppy/nipoppy
 description: Lightweight framework for organising and processing neuroimaging and clinical
   data, built on BIDS.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_027826
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/nipoppy
 schema_type: xyzri:XYZProject
 short_name: Nipoppy

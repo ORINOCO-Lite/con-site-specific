@@ -40,6 +40,10 @@ description: ReproMan (Reproducible computational environments Manager; formerly
   and/or Conda packages, VCS repositories, etc), so that computational environments could
   be analyzed, and re-created.
 display_label: ReproMan
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_018468
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/97ded4aa-108d-4b84-8195-d6076dce63ce
   roles:

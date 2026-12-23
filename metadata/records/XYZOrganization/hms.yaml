@@ -13,6 +13,10 @@ attributes:
   value: Harvard Medical School.
 description: Harvard Medical School.
 display_label: Harvard Medical School
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_011267
+  schema_type: dlthings:Identifier
 name: Harvard Medical School
 pid: xyzrins:organizations/hms
 schema_type: xyzri:XYZOrganization

@@ -98,6 +98,10 @@ description: DataLad is ongoing work funded by NSF and German BMBF, to adapt the
   single interface. It enables students and scientists to operate on data using familiar concepts,
   such as files and directories, while transparently managing data access and authorization
   with underlying hosting providers.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003931
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nsf-1912266
   roles:

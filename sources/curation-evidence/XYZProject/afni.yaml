@@ -17,3 +17,11 @@ assertions:
       where the earlier work actually is.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_005927
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_005927.json
+    locator: item.name and distributions.current[].uri
+    quote: Analysis of Functional NeuroImages; http://afni.nimh.nih.gov/afni/
+    confidence: certain
+    captured: '2026-12-23'

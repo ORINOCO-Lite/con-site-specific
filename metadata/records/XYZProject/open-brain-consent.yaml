@@ -66,6 +66,10 @@ description: 'Open Brain Consent initiative aims to facilitate neuroimaging data
   providing an "out of the box" solution addressing human subjects concerns: a widely acceptable
   consent form allowing deposition of anonymized data to public data archives, and a collection
   of tools/pipelines to help anonymization of neuroimaging data making it ready for sharing.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_022972
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/87be5fa3-80fb-4221-8406-2ddd40fb1fd1
   roles:

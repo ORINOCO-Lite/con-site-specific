@@ -1,0 +1,11 @@
+record: xyzrins:projects/statsmodels
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_016074
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_016074.json
+  locator: item.name and distributions.current[].uri
+  quote: statsmodel; http://www.statsmodels.org/
+  confidence: certain
+  captured: '2026-12-23'

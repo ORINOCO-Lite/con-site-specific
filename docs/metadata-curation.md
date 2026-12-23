@@ -579,6 +579,61 @@ dataset also carries its archive's accession as an identifier,
 `OPENNEURO:ds000241` or `DANDI:000027`, which the site shows on the dataset
 and as the tag after a paper that uses it.
 
+## RRIDs
+
+A project, instrument or organization that the [SciCrunch
+Registry](https://rrid.site) describes carries its Research Resource
+Identifier as an identifier, with the registry (itself `rrid:SCR_005400`) as
+the creator:
+
+```yaml
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003931
+  schema_type: dlthings:Identifier
+```
+
+The notation is the form to cite, `RRID:SCR_003931`; the `rrid:` prefix
+expands to `https://scicrunch.org/resolver/RRID:`, so the registry's record is
+at `https://scicrunch.org/resolver/RRID:SCR_003931` (append `.json` for the
+data).  `git grep -h 'notation: RRID:' metadata/records` lists them all.
+
+Unlike a GitHub account, an ORCID or a DOI, whose notations are bare, this
+one keeps its prefix, as an RRID is written with it.
+
+Record one only after reading the registry's record: its name, abbreviation
+or synonyms, and URL have to be of the same thing at the same scope.  The
+evidence file quotes that name and URL (`kind: registry`, with the resolver's
+JSON as the source), so a later reader can compare them with ours.  The 66
+recorded on 2026-12-23 were each matched that way by two independent
+look-ups.  What that turned up:
+
+- The registry has look-alikes and neighbours: SCR_011273 is Harvard
+  University and not its Medical School, SCR_016248 is the original
+  Singularity Hub and not our archive of it, SCR_013141 is the NIPY community
+  and SCR_002489 the nipy package.
+- It keeps duplicates.  Use the one that the registry's JSON gives as `rrid.curie`
+  (SCR_014074 for HED, not SCR_017630); where both are live, the one with the
+  resource's own URL and more mentions (SCR_020940 for brainlife, not
+  SCR_016513).  A retired identifier answers the resolver with a redirect or
+  an error and no JSON (SCR_016005 for ReproNim, SCR_017419 for OSF).
+- One registry record may fit two of ours, a project and the instrument that
+  is its software or service: DataLad, ReproMan, and DANDI with
+  dandiarchive.org.  Both then carry it.  It does not go on a narrower or
+  wider record: SCR_017571 is not on `dandi-archive` (the software) or
+  `dandi-ember`, SCR_016001 is on ReproNim and not on its TR&D3, and
+  SCR_005031 is on OpenNeuro only, though the registry lists OpenfMRI as its
+  former name.
+- A record at a slightly different scope is accepted where the registry has
+  no closer one: SCR_005972 is all of MNE (MNE-Python is its synonym),
+  SCR_027847 the Neurobagel ecosystem, SCR_008749 the Human Connectome
+  Coordination Facility, which is what our HCP record describes (SCR_006942
+  is the NIH Human Connectome Project, the programme).
+- Not recorded, as the registry's record is unclear: SCR_008428 has BioSig's
+  URL and description under the name of an unrelated imaging system, and
+  SCR_011664 is a stub for the University of Massachusetts Medical School
+  under its name before 2021.
+
 ## Open questions
 
 Narrowed from four; two are now answered.
@@ -613,7 +668,7 @@ Narrowed from four; two are now answered.
    machine overlay records that every `/attributes` slot of `con.yaml` came
    from `con/dump-research-info` via
    `xyzrins:source-adapters/dump-research-info/v2`. A hand-added
-   `foundingDate`, the timed associations, and the objectives are all
+   `foundingDate`, the timed associations, the objectives and the RRIDs are all
    candidates for erasure by the next import, and no code links the two, so
    nothing would notice. Does `dump-research-info` need to learn about these,
    or does curation run after import?

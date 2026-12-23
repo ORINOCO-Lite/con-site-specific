@@ -69,6 +69,9 @@ identifiers:
 - creator: xyzrins:projects/neuroschema
   notation: neuroschema:ember
   schema_type: dlthings:Identifier
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_026700
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-ember
   roles:

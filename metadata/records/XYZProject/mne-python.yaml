@@ -20,6 +20,10 @@ attributes:
   value: https://github.com/mne-tools/mne-python
 description: 'MEG and EEG analysis in Python: preprocessing, source estimation, time-frequency
   analysis and statistics.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_005972
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/mne-python
 schema_type: xyzri:XYZProject
 short_name: mne-python

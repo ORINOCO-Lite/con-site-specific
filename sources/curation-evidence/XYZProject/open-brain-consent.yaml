@@ -65,3 +65,12 @@ assertions:
       The repository's first commit, by Yaroslav Halchenko; 153 commits in all.
     confidence: certain
     captured: "2026-10-29"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_022972
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_022972.json
+    locator: item.name and distributions.current[].uri
+    quote: Open Brain Consent; https://open-brain-consent.readthedocs.io/en/stable/
+    confidence: certain
+    captured: '2026-12-23'

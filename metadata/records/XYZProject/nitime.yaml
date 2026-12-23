@@ -18,6 +18,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://github.com/nipy/nitime
 description: Timeseries analysis for neuroscience data.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002504
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/nitime
 schema_type: xyzri:XYZProject
 short_name: Nitime

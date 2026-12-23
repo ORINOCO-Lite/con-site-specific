@@ -53,3 +53,12 @@ assertions:
       First Austin Macdonald commit.
     confidence: certain
     captured: "2026-10-27"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_018467
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_018467.json
+    locator: item.name and distributions.current[].uri
+    quote: ReproNim/containers; http://www.nitrc.org/projects/reprocontainers/
+    confidence: certain
+    captured: '2026-12-23'

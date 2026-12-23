@@ -13,3 +13,11 @@ assertions:
       Her first Nipype commit; 250 in all, through 2022-09-20, counted from a clone (one identity, Dorota Jarecka <djarecka@gmail.com>).  Her later work on Nipype 2 is in its own repository, nipype/pydra (1004 commits from 2018-10-08), which has no record here.
     confidence: certain
     captured: "2026-12-01"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_002502
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_002502.json
+    locator: item.name and distributions.current[].uri
+    quote: Nipype; http://nipy.org/nipype/
+    confidence: certain
+    captured: '2026-12-23'

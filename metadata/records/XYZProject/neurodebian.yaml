@@ -59,6 +59,10 @@ description: NeuroDebian is a turnkey research software platform for all aspects
   affects their availability for actual research activities, as well as their motivation to
   test new analysis tools and stay connected with the latest methodological developments in
   the field.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_004401
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/self-hosted-it
   roles:

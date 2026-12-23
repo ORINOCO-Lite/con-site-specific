@@ -1,0 +1,11 @@
+record: xyzrins:projects/fsl
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_002823
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_002823.json
+  locator: item.name and distributions.current[].uri
+  quote: FSL; http://www.fmrib.ox.ac.uk/fsl/
+  confidence: certain
+  captured: '2026-12-23'

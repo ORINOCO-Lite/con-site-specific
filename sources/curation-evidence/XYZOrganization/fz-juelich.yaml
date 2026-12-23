@@ -1,0 +1,11 @@
+record: ror:02nv7yv05
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_023416
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_023416.json
+  locator: item.name and distributions.current[].uri
+  quote: Research Center Jülich; Jülich; Germany; https://www.fz-juelich.de/en
+  confidence: certain
+  captured: '2026-12-23'

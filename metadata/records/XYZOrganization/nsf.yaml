@@ -12,6 +12,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: government
 display_label: NSF
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_012938
+  schema_type: dlthings:Identifier
 name: National Science Foundation
 pid: ror:021nxhr62
 schema_type: xyzri:XYZOrganization

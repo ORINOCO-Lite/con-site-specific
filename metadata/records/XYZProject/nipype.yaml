@@ -39,6 +39,10 @@ attributes:
   value: https://github.com/nipy/nipype
 description: Workflows and uniform interfaces across neuroimaging packages, so pipelines
   can mix tools from different suites.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002502
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/nipype
 schema_type: xyzri:XYZProject
 short_name: Nipype

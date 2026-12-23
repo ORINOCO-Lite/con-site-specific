@@ -20,6 +20,10 @@ attributes:
   value: https://github.com/Psychtoolbox-3/Psychtoolbox-3
 description: A free set of Matlab and GNU Octave functions for vision and neuroscience
   research, giving precise control over stimulus display and response collection.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002881
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/psychtoolbox
 schema_type: xyzri:XYZProject
 short_name: Psychtoolbox

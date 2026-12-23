@@ -28,6 +28,10 @@ attributes:
   value: https://github.com/afni/afni
 description: Official AFNI source and documentation. AFNI is a suite of programs for analysing,
   visualising and interacting with functional and anatomical MRI data.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_005927
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/afni
 schema_type: xyzri:XYZProject
 short_name: AFNI

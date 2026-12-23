@@ -17,6 +17,10 @@ attributes:
   value: HCP
 description: The Connectome Coordination Facility houses and distributes public research
   data from studies focused on mapping human brain connectivity.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_008749
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/hcp
 schema_type: xyzri:XYZProject
 short_name: HCP

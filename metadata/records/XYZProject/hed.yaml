@@ -33,6 +33,9 @@ identifiers:
 - creator: xyzrins:projects/neuroschema
   notation: neuroschema:hed
   schema_type: dlthings:Identifier
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_014074
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:
