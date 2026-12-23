@@ -407,6 +407,13 @@ are literals, as ROR has them; a publication's type is its `kind`.)
 - One ROR does not list may be given types from the same vocabulary by the
   curator (the Irv and Helga Cooper Foundation: `funder`, `nonprofit`).
 
+An organization's logo is `content/organizations/<record file name>/logo.*`,
+as a project's is. ROR has no logos: a funder's is taken from its own site
+where that serves one (NSF, The Neuro), else from Wikimedia Commons (NIH,
+Meta), and a raster one is annexed with that address registered. These are
+the organizations' marks, shown to name them as funders, not ours to license.
+BMBF has none yet: its own site now shows its successor's (BMFTR).
+
 A site that groups organizations derives its groups from these, so that a
 new funder needs no change in the site's code. For the support page of
 centerforopenneuroscience.org the intended reading is, ignoring `funder` and
