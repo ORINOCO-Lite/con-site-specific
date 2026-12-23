@@ -4,6 +4,17 @@ associated_with:
   roles:
   - marcrel:led
   schema_type: dlthings:Association
+- description: Named as a BEP lead in the BIDS website's own data/beps/beps.yml.
+  object: xyzrins:persons/ben-dichter
+  roles:
+  - marcrel:led
+  schema_type: dlthings:Association
+- description: 9 commits in the BEP's pull request, bids-standard/bids-specification
+    2307.
+  object: xyzrins:persons/cody-baker
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
 attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
