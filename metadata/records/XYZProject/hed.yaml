@@ -29,6 +29,10 @@ description: 'Hierarchical Event Descriptors: a controlled vocabulary and annota
   for describing what happened during an experiment, at the resolution of individual events.
   The annotation layer BIDS event files carry and NEMAR searches by.'
 display_label: HED
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:hed
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:
