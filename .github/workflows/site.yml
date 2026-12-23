@@ -1,0 +1,75 @@
+name: Build the website
+
+# Renders https://centerforopenneuroscience.org from the records as they are
+# in this pull request, with the site's own scripts (`make project`, then
+# Pelican), so that a record the site cannot render fails here and not in the
+# site's daily update from this store.  The built site is kept as the `site`
+# artifact of the run: download it and serve the folder to look at the
+# result, e.g. `python3 -m http.server -d site`.
+#
+# The site is taken from its default branch unless a run is started by hand
+# with another ref, so a broken site fails here too.  A funder its support
+# page has no section for is a warning on the run, not a failure.  Needs no
+# secrets: both repositories and their media are public.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      site-ref:
+        description: Branch, tag or commit of con/centerforopenneuroscience.org to build with
+        default: master
+
+# a newer push to a pull request replaces the build of the older one
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: centerforopenneuroscience.org builds
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      # `git annex init` commits to the git-annex branch; a runner has no identity
+      GIT_AUTHOR_NAME: site-build
+      GIT_AUTHOR_EMAIL: ci@localhost
+      GIT_COMMITTER_NAME: site-build
+      GIT_COMMITTER_EMAIL: ci@localhost
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: store
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: con/centerforopenneuroscience.org
+          ref: ${{ inputs.site-ref || 'master' }}
+          path: site
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.13"
+      - run: pip install pelican markdown pyyaml git-annex
+      - name: Fetch the logos and portraits, and the site's images
+        run: |
+          store/tools/check-annex-content
+          cd site && scripts/annex-get site
+      - name: Render the pages from the records, then the site
+        working-directory: site
+        env:
+          CON_RECORD_STORE: ${{ github.workspace }}/store
+        run: |
+          make project
+          python3 scripts/validate_html.py content/
+          make html
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: site/output
+          retention-days: 14

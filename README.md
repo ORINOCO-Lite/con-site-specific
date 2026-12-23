@@ -75,6 +75,9 @@ pixi run serve
 Review the source diff and rendered build.
 Do not commit or hand-edit generated projection output.
 
+Every pull request also builds [centerforopenneuroscience.org](https://github.com/con/centerforopenneuroscience.org) from its records (`.github/workflows/site.yml`).
+The run fails when that site cannot render a record, and keeps the built site as its `site` artifact.
+
 ## Documentation above this layer
 
 - [Orinoco Lite template](https://github.com/ORINOCO-Lite/orinoco-lite-template): downstream scaffold creation and maintenance.
