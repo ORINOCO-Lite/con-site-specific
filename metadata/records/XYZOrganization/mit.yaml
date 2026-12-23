@@ -14,6 +14,12 @@ attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
   value: Massachusetts Institute of Technology.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: education
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 description: Massachusetts Institute of Technology.
 display_label: MIT
 identifiers:

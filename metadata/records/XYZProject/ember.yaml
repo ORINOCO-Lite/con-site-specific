@@ -66,6 +66,9 @@ description: Ecosystem for Multi-modal Brain-behavior Experimentation and Resear
   on integration with DANDI and involved standards.
 display_label: EMBER
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:ember
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_026700
   schema_type: dlthings:Identifier

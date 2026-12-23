@@ -30,6 +30,9 @@ description: 'Hierarchical Event Descriptors: a controlled vocabulary and annota
   The annotation layer BIDS event files carry and NEMAR searches by.'
 display_label: HED
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:hed
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_014074
   schema_type: dlthings:Identifier

@@ -1,0 +1,52 @@
+associated_with:
+- description: Named as a BEP lead in the BIDS website's own data/beps/beps.yml.
+  object: xyzrins:persons/ben-dichter
+  roles:
+  - marcrel:led
+  schema_type: dlthings:Association
+- description: '16 commits in the BEP''s pull request, bids-standard/bids-specification 2231:
+    the common media file definitions and their rendering from the schema.'
+  object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+- description: Co-author of 2 commits in the BEP's pull request, bids-standard/bids-specification
+    2231.
+  object: xyzrins:persons/cody-baker
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+- description: The BIDS maintainer assigned to the BEP, per data/beps/beps.yml of the BIDS
+    website.
+  object: xyzrins:persons/seyed-yahya-shirazi
+  roles:
+  - xyzrins:agent-roles/7e8c6eda-7d12-4c9f-9a3e-225e53a3db46
+  schema_type: dlthings:Association
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://bids.neuroimaging.io/bep047
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: 'BEP047: Audio/video recordings for behavioral experiments'
+- predicate: dlthings:section
+  schema_type: dlthings:AttributeSpecification
+  value: Standards
+description: 'Extends BIDS to audio and video recordings of behavior: new audio and video
+  suffixes in beh/, with common definitions of media files and their metadata. Lead: Benjamin
+  Dichter.'
+display_label: BEP047
+influenced_by:
+- object: xyzrins:objectives/cross-standards-harmonization
+  roles:
+  - xyzrins:entity-roles/1160471a-9f8e-4379-85f2-351a2a36ef40
+  schema_type: xyzri:XYZInfluence
+part_of:
+- xyzrins:projects/bids
+pid: xyzrins:projects/bep047
+schema_type: xyzri:XYZProject
+short_name: BEP047
+started:
+  at_time: '2025-10-25'
+  schema_type: dlthings:Start
+title: 'BEP047: Audio/video recordings for behavioral experiments'

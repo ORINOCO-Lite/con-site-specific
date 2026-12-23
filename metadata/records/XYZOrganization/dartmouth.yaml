@@ -13,6 +13,12 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: Dartmouth College, Hanover, New Hampshire. Host institution of the Center for
     Open Neuroscience.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: education
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 characterized_by:
 - object: https://www.wikidata.org/entity/Q131908
   predicate: dlthings:at_location

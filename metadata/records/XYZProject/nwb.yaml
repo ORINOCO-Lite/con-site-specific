@@ -63,6 +63,9 @@ description: NWB is a data standard for neurophysiology, providing neuroscientis
   It is a standard supported by BIDS and the DANDI archive.
 display_label: NWB
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:nwb
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_015242
   schema_type: dlthings:Identifier

@@ -100,6 +100,11 @@ W3CISO = re.compile(
     r"^\d{4}-[01]\d-[0-3]\dT[0-2]\d:[0-5]\d(:[0-5]\d(\.\d+)?)?"
     r"([+-][0-2]\d:[0-5]\d|Z)$")
 
+# The `types` of ROR's schema v2, the vocabulary of an organization's
+# dcterms:type (docs/metadata-curation.md, "What kind of organization").
+ROR_TYPES = {"archive", "company", "education", "facility", "funder",
+             "government", "healthcare", "nonprofit", "other"}
+
 RULE = {
     "backed": "every dated slot needs an evidence assertion whose `path` points at it",
     "bound": "an artifact-derived `started` is an upper bound and an `ended` a "
@@ -121,6 +126,10 @@ RULE = {
                 "tools/sync_descriptions.py, never the two separately"),
     "link": ("an `xyzrins:` link in `dlthings:description_html` must name a "
              "record in this store; each site resolves it to its own URL"),
+    "orgtype": ("an organization's `dcterms:type` is one of ROR's types ("
+                + ", ".join(sorted(ROR_TYPES)) + "), and one that ROR lists "
+                "(a `ror:` pid, or a ror.org `exact_mappings` entry) carries "
+                "at least one -- see \"What kind of organization\""),
     "pointer": "an evidence `path` must resolve in the record it names",
     "iso": "at_time must be W3CISO8601: YYYY, YYYY-MM, YYYY-MM-DD, or a full timestamp",
     "role": "a role must be an IRI (prefix:local), not a bare word",
@@ -267,6 +276,20 @@ BLOCK = re.compile(r"<(?:ul|ol|div|figure|blockquote|table|p)\b", re.I)
 PID_LINK = re.compile(r'href="(xyzrins:[^"]*)"')
 
 
+def orgtype_problems(doc):
+    """What is wrong with an organization's dcterms:type attributes."""
+    types = [a.get("value") for a in doc.get("attributes") or []
+             if isinstance(a, dict) and a.get("predicate") == "dcterms:type"]
+    out = [f"dcterms:type {t!r} is not a ROR type" for t in types
+           if t not in ROR_TYPES]
+    in_ror = str(doc.get("pid", "")).startswith("ror:") or any(
+        str(m).startswith("https://ror.org/")
+        for m in doc.get("exact_mappings") or [])
+    if in_ror and not types:
+        out.append("ROR lists this organization, and it has no dcterms:type")
+    return out
+
+
 def lead_text(markup):
     """The plain text of the first paragraph of an HTML description.
 
@@ -343,6 +366,10 @@ def main():
 
         for msg in label_problems(doc):
             fails.append((path, msg))
+
+        if doc.get("schema_type") == "xyzri:XYZOrganization":
+            for msg in orgtype_problems(doc):
+                fails.append((path, f"{msg} -- {RULE['orgtype']}"))
 
         markup = description_html(doc)
         if (isinstance(markup, str) and doc.get("schema_type") in DERIVED_DESCRIPTION

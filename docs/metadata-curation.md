@@ -19,6 +19,7 @@ sources/curation-evidence/        why we believe a hand-written claim
 tools/
   linkml_check.sh                 gate 1: the schema
   validate_records.py             gate 2: the curation rules
+  neuroschema_ids.py              the records' NeuroSchema ids (needs the network)
 ```
 
 ## Two gates, and neither is redundant
@@ -392,6 +393,35 @@ shapes to look for by hand.
   "Matteo Visconti dOC" -- 94 PyMVPA commits that a single-spelling count
   reported as 3. Match on surname plus known handles, and add them up.
 
+## What kind of organization
+
+An organization carries what kind it is as `dcterms:type` attributes, one
+each, in the vocabulary of ROR's `types`: `archive`, `company`, `education`,
+`facility`, `funder`, `government`, `healthcare`, `nonprofit`, `other`. (These
+are literals, as ROR has them; a publication's type is its `kind`.)
+
+- An organization ROR lists has ROR's own types, copied from
+  `https://api.ror.org/v2/organizations/<id>` and not judged here, in
+  alphabetical order. The validator requires at least one.
+- One with a local pid whose ROR entry is known names it in `exact_mappings`
+  (`https://ror.org/<id>`) and carries ROR's types too (Meta).
+- One ROR does not list may be given types from the same vocabulary by the
+  curator (the Irv and Helga Cooper Foundation: `funder`, `nonprofit`).
+
+An organization's logo is `content/organizations/<record file name>/logo.*`,
+as a project's is. ROR has no logos: a funder's is taken from its own site
+where that serves one (NSF, The Neuro), else from Wikimedia Commons (NIH,
+Meta), and a raster one is annexed with that address registered. These are
+the organizations' marks, shown to name them as funders, not ours to license.
+BMBF has none yet: its own site now shows its successor's (BMFTR).
+
+A site that groups organizations derives its groups from these, so that a
+new funder needs no change in the site's code. For the support page of
+centerforopenneuroscience.org the intended reading is, ignoring `funder` and
+taking the first that applies: `government` is Federal (of any country, and
+strictly any level of government), `company` is Corporate, and `nonprofit`,
+`healthcare` or `education` is Non-profit; anything else is left to the site.
+
 ## When CON itself began
 
 `whois centerforopenneuroscience.org` gives `Creation Date:
@@ -457,6 +487,55 @@ checked against a dump of pool.psychoinformatics.de's public records:
 distribits, datalad-container, the Psychoinformatics group,
 Forschungszentrum Jülich, and the SPIE Newsroom piece on PyMVPA, which that
 store holds without its DOI.
+
+## An id in NeuroSchema
+
+[NeuroSchema](https://neuroschema.org/) (`xyzrins:projects/neuroschema`)
+catalogs neuroscience standards and draws them, with the archives and
+formats around them, as an ecosystem graph.  A record of something that
+graph shows carries the node's id as an identifier:
+
+```yaml
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:bids
+  schema_type: dlthings:Identifier
+```
+
+`neuroschema:<id>` is a node of <https://neuroschema.org/ecosystem.json>
+(`nodes[].id`).  Every node has a view of the graph at
+`https://neuroschema.org/ecosystem/?focus=<id>`; a catalog entry (a node
+with `entry`, from `data/catalog.json` in sensein/neuroschema) also has a
+page at `https://neuroschema.org/o/<id>/`, while an archive such as DANDI
+is in the graph only.  The website shows NeuroSchema's graph of the node
+under a project that carries one and that it lists on /projects.
+
+It is NeuroSchema's key for the thing we record, and an identifier rather
+than an `exact_mappings` entry for practical reasons: `exact_mappings`
+holds full IRIs, of the same record in another ORINOCO store, which the
+website's graph joins on; and a node that is not a catalog entry (DANDI,
+DICOM) has no page whose address could be that IRI.  As a notation it is
+also not a CURIE to expand: NeuroSchema's own JSON-LD binds `neuroschema:`
+to its vocabulary, `https://neuroschema.org/ns#`.
+
+An id goes on one record, the project where there is one: DANDI's is on
+`projects/dandi`, not also on the `dandiarchive-org` instrument that shares
+the node's homepage.
+
+`tools/neuroschema_ids.py` reads the listing, fails an id it does not have,
+and names the records without an id that share a homepage or a name with a
+node.  It also writes them, and that is how the ids here were recorded, so
+that the commit carries the command:
+
+```console
+datalad run -m "metadata: NeuroSchema id on ..." \
+  "tools/neuroschema_ids.py --add XYZProject/bids XYZInstrument/foo=bar"
+```
+
+Read the node before recording one: DANDI the archive is
+`neuroschema:dandi`, and its metadata schema is `neuroschema:dandi-schema`,
+on the instrument.  The tool needs the network, so it is not one of the
+gates; run it when adding an id, and now and then for new nodes.
 
 ## Parts and collaborations
 

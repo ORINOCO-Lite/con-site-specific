@@ -8,6 +8,12 @@ attributes:
 - predicate: skos:altLabel
   schema_type: dlthings:AttributeSpecification
   value: MNI
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: healthcare
 description: Neuroscience research institute and hospital of McGill University in
   Montreal, which declared itself an open science institute and awards the Neuro -
   Irv and Helga Cooper Foundation Open Science Prizes.

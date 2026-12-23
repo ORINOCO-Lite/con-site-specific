@@ -1,0 +1,17 @@
+record: xyzrins:projects/bep047
+format: con-association-evidence-v1
+
+assertions:
+  - path: /started/at_time
+    value: "2025-10-25"
+    bound: upper
+    kind: upstream-git
+    source: https://github.com/bids-standard/bids-specification
+    locator: ee69b4c
+    quote: "feat(beh): add audio and video recording support"
+    note: >-
+      The first commit of the BEP's pull request (2231), by Ben Dichter.  An
+      upper bound: the proposal was discussed before it had a branch.  The
+      BIDS website's data/beps/beps.yml gives 2025-10 for the pull request.
+    confidence: certain
+    captured: "2026-12-23"

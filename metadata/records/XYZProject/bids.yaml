@@ -75,6 +75,25 @@ associated_with:
   roles:
   - xyzrins:agent-roles/steering-committee-member
   schema_type: dlthings:Association
+- description: 209 commits to bids-standard/bids-specification, 2018-2023 (nearly
+    all in 2022-2023), most of them the schema-driven validator and test data of
+    bidsschematools.
+  object: xyzrins:persons/horea-ioanas
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+- description: 9 commits to bids-standard/bids-specification in 2025, validating the
+    BIDS schema against its metaschema with jsonschema in bidsschematools.
+  object: xyzrins:persons/isaac-to
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+- description: 3 commits (2 fixes) to bids-standard/bids-specification in 2025,
+    besides his part in BEP032 and BEP047.
+  object: xyzrins:persons/cody-baker
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
 attributes:
 - predicate: foaf:homepage
   schema_type: dlthings:AttributeSpecification
@@ -112,6 +131,9 @@ description: BIDS is a project led by a steering group elected by the BIDS commu
   a simple and intuitive way to organize and describe your neuroimaging and behavioral data.
 display_label: Brain Imaging Data Structure (BIDS)
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:bids
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_016124
   schema_type: dlthings:Identifier

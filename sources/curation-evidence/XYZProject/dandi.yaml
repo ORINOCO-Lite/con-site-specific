@@ -56,7 +56,7 @@ assertions:
     confidence: certain
     captured: "2026-12-01"
 
-  - path: /identifiers/0/notation
+  - path: /identifiers/1/notation
     value: RRID:SCR_017571
     kind: registry
     source: https://scicrunch.org/resolver/RRID:SCR_017571.json

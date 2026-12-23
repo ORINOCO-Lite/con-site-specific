@@ -14,6 +14,12 @@ attributes:
 - predicate: skos:altLabel
   schema_type: dlthings:AttributeSpecification
   value: BMFTR
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: government
 description: German federal ministry that funds research, and the German side of the
   US-German CRCNS program. It is named here as it was when it made the awards recorded
   here; ROR now lists it as the Federal Ministry of Research, Technology and Space

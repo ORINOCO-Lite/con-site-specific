@@ -1,0 +1,40 @@
+associated_with:
+- description: Review of the BEP's pull request, bids-standard/bids-specification 2123; 2
+    commits there apply his suggestions.
+  object: xyzrins:persons/yaroslav-halchenko
+  roles:
+  - marcrel:ctb
+  schema_type: dlthings:Association
+- description: 22 commits in the BEP's pull request, bids-standard/bids-specification 2123;
+    one of the two BIDS maintainers assigned to the BEP, per data/beps/beps.yml of the BIDS
+    website.
+  object: xyzrins:persons/chris-markiewicz
+  roles:
+  - marcrel:ctb
+  - xyzrins:agent-roles/7e8c6eda-7d12-4c9f-9a3e-225e53a3db46
+  schema_type: dlthings:Association
+attributes:
+- predicate: foaf:homepage
+  schema_type: dlthings:AttributeSpecification
+  value: https://bids.neuroimaging.io/bep036
+- predicate: skos:altLabel
+  schema_type: dlthings:AttributeSpecification
+  value: 'BEP036: Phenotypic Data Guidelines'
+- predicate: dlthings:section
+  schema_type: dlthings:AttributeSpecification
+  value: Standards
+description: 'Guidelines for phenotypic and assessment data in BIDS: how to organize tabular
+  measurement tools and describe them. Leads: Eric Earl, Samuel Guay, Sebastian Urchs, Arshitha
+  Basavaraj, Dustin Moraczewski.'
+display_label: BEP036
+influenced_by:
+- object: xyzrins:objectives/cross-standards-harmonization
+  roles:
+  - xyzrins:entity-roles/1160471a-9f8e-4379-85f2-351a2a36ef40
+  schema_type: xyzri:XYZInfluence
+part_of:
+- xyzrins:projects/bids
+pid: xyzrins:projects/bep036
+schema_type: xyzri:XYZProject
+short_name: BEP036
+title: 'BEP036: Phenotypic Data Guidelines'

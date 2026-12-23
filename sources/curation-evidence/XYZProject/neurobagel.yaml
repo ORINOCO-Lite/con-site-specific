@@ -17,7 +17,7 @@ assertions:
       made for a person with neither.
     confidence: certain
     captured: "2026-10-11"
-  - path: /identifiers/0/notation
+  - path: /identifiers/1/notation
     value: RRID:SCR_027847
     kind: registry
     source: https://scicrunch.org/resolver/RRID:SCR_027847.json

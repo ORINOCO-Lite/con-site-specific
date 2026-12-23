@@ -58,6 +58,9 @@ description: Distributed Archives for Neurophysiology Data Integration (DANDI) i
   client tools to assist with introspection and organization of data following NWB standard.
 display_label: DANDI
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:dandi
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_017571
   schema_type: dlthings:Identifier

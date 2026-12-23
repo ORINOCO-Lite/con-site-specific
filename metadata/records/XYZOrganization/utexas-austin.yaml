@@ -11,6 +11,12 @@ attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
   value: Public research university in Austin, Texas.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: education
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 description: Public research university in Austin, Texas.
 display_label: University of Texas at Austin
 identifiers:

@@ -1,7 +1,7 @@
 record: xyzrins:projects/dicom
 format: con-association-evidence-v1
 assertions:
-- path: /identifiers/0/notation
+- path: /identifiers/1/notation
   value: RRID:SCR_008925
   kind: registry
   source: https://scicrunch.org/resolver/RRID:SCR_008925.json

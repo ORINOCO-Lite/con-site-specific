@@ -24,7 +24,7 @@ assertions:
       His first commit in nidm-specs (11 there).  Yaroslav Halchenko asked on 2026-11-11 that Satra be linked to NIDM, being "associated heavily" with it.
     confidence: certain
     captured: "2026-11-11"
-  - path: /identifiers/0/notation
+  - path: /identifiers/1/notation
     value: RRID:SCR_013667
     kind: registry
     source: https://scicrunch.org/resolver/RRID:SCR_013667.json

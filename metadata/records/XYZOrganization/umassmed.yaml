@@ -14,6 +14,12 @@ attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
   value: UMass Chan Medical School, Worcester, Massachusetts.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: education
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 description: UMass Chan Medical School, Worcester, Massachusetts.
 display_label: UMass Chan Medical School
 name: University of Massachusetts Chan Medical School

@@ -25,6 +25,9 @@ attributes:
 description: 'Federated search across neuroimaging studies: a schema, a CLI for annotating
   datasets, and a query tool over the resulting graph.'
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:neurobagel
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_027847
   schema_type: dlthings:Identifier

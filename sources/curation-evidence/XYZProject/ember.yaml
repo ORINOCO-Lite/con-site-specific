@@ -13,7 +13,7 @@ assertions:
       First commit of Cody Baker's neurosift PR #340 'Add EMBER', adding the EMBER archive to Neurosift; followed by EMBER upload support in neuroconv (#1486) and work in aplbrain/ember-dandi-access-summaries, aplbrain/BBQS-EMBER-web and emberarchive/.github.
     confidence: certain
     captured: "2026-10-29"
-  - path: /identifiers/0/notation
+  - path: /identifiers/1/notation
     value: RRID:SCR_026700
     kind: registry
     source: https://scicrunch.org/resolver/RRID:SCR_026700.json

@@ -37,6 +37,9 @@ description: A family of specifications for describing neuroimaging experiments,
   the ancestor of the provenance work now carried into BIDS as BEP028.
 display_label: NIDM
 identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:nidm
+  schema_type: dlthings:Identifier
 - creator: rrid:SCR_005400
   notation: RRID:SCR_013667
   schema_type: dlthings:Identifier
