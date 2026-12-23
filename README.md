@@ -77,6 +77,7 @@ Do not commit or hand-edit generated projection output.
 
 Every pull request also builds [centerforopenneuroscience.org](https://github.com/con/centerforopenneuroscience.org) from its records (`.github/workflows/site.yml`).
 The run fails when that site cannot render a record, and keeps the built site as its `site` artifact.
+Once GitHub Pages serves this repository's `gh-pages` branch, a comment on the pull request links a preview of the site.
 
 ## Documentation above this layer
 
