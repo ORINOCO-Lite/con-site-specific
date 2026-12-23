@@ -5,6 +5,12 @@ attributes:
 - predicate: skos:altLabel
   schema_type: dlthings:AttributeSpecification
   value: National Institutes of Health
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: government
 display_label: NIH
 name: National Institutes of Health
 pid: ror:01cwqze88

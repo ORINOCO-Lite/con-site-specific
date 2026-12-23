@@ -5,7 +5,15 @@ attributes:
 - predicate: skos:altLabel
   schema_type: dlthings:AttributeSpecification
   value: Meta Platforms, Inc.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: company
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 display_label: Meta
+exact_mappings:
+- https://ror.org/01zbnvs85
 name: Meta Platforms, Inc.
 pid: xyzrins:organizations/meta
 schema_type: xyzri:XYZOrganization

@@ -11,6 +11,12 @@ attributes:
 - predicate: dcterms:description
   schema_type: dlthings:AttributeSpecification
   value: Public research university in Montreal, Quebec.
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: education
+- predicate: dcterms:type
+  schema_type: dlthings:AttributeSpecification
+  value: funder
 description: Public research university in Montreal, Quebec.
 display_label: McGill University
 name: McGill University

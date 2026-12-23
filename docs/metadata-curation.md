@@ -392,6 +392,17 @@ shapes to look for by hand.
   "Matteo Visconti dOC" -- 94 PyMVPA commits that a single-spelling count
   reported as 3. Match on surname plus known handles, and add them up.
 
+## What kind of organization
+
+An organization that ROR lists carries ROR's own `types` for it, one
+`dcterms:type` attribute each (`government`, `funder`, `education`, `company`,
+`healthcare`, `facility`, ...), copied from `https://api.ror.org/v2/organizations/<id>`
+and not judged here. A site that groups organizations, as the support page
+groups funders into federal, corporate and non-profit, derives its groups from
+these, so that a new funder needs no change in the site's code. An organization
+with a local pid whose ROR entry is known names it in `exact_mappings` and
+carries the types too (Meta).
+
 ## When CON itself began
 
 `whois centerforopenneuroscience.org` gives `Creation Date:
