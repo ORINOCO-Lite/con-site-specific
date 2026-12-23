@@ -392,6 +392,35 @@ shapes to look for by hand.
   "Matteo Visconti dOC" -- 94 PyMVPA commits that a single-spelling count
   reported as 3. Match on surname plus known handles, and add them up.
 
+## What kind of organization
+
+An organization carries what kind it is as `dcterms:type` attributes, one
+each, in the vocabulary of ROR's `types`: `archive`, `company`, `education`,
+`facility`, `funder`, `government`, `healthcare`, `nonprofit`, `other`. (These
+are literals, as ROR has them; a publication's type is its `kind`.)
+
+- An organization ROR lists has ROR's own types, copied from
+  `https://api.ror.org/v2/organizations/<id>` and not judged here, in
+  alphabetical order. The validator requires at least one.
+- One with a local pid whose ROR entry is known names it in `exact_mappings`
+  (`https://ror.org/<id>`) and carries ROR's types too (Meta).
+- One ROR does not list may be given types from the same vocabulary by the
+  curator (the Irv and Helga Cooper Foundation: `funder`, `nonprofit`).
+
+An organization's logo is `content/organizations/<record file name>/logo.*`,
+as a project's is. ROR has no logos: a funder's is taken from its own site
+where that serves one (NSF, The Neuro), else from Wikimedia Commons (NIH,
+Meta), and a raster one is annexed with that address registered. These are
+the organizations' marks, shown to name them as funders, not ours to license.
+BMBF has none yet: its own site now shows its successor's (BMFTR).
+
+A site that groups organizations derives its groups from these, so that a
+new funder needs no change in the site's code. For the support page of
+centerforopenneuroscience.org the intended reading is, ignoring `funder` and
+taking the first that applies: `government` is Federal (of any country, and
+strictly any level of government), `company` is Corporate, and `nonprofit`,
+`healthcare` or `education` is Non-profit; anything else is left to the site.
+
 ## When CON itself began
 
 `whois centerforopenneuroscience.org` gives `Creation Date:
