@@ -26,5 +26,8 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: rly
   schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0001-9238-0642
+  schema_type: xyzri:ORCID
 pid: xyzrins:persons/ryan-ly
 schema_type: xyzri:XYZPerson

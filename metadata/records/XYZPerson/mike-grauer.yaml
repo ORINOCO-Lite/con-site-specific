@@ -22,5 +22,8 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: mgrauer
   schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0002-4167-1076
+  schema_type: xyzri:ORCID
 pid: xyzrins:persons/mike-grauer
 schema_type: xyzri:XYZPerson

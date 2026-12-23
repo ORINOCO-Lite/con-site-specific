@@ -25,5 +25,8 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: dorahermes
   schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0002-8683-8909
+  schema_type: xyzri:ORCID
 pid: xyzrins:persons/dora-hermes
 schema_type: xyzri:XYZPerson

@@ -16,6 +16,9 @@ attributes:
 - predicate: dlthings:given_name
   schema_type: dlthings:AttributeSpecification
   value: Brock
+- predicate: dlthings:github
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/brockwester
 description: PI of the EMBER archive. Assistant Program Manager at the Johns Hopkins
   University Applied Physics Laboratory. Research focuses on connectomics, brain mapping,
   and BossDB.
