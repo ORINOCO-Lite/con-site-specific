@@ -17,3 +17,11 @@ assertions:
       Good enough to order a page by; not a founding date.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_018468
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_018468.json
+    locator: item.name and distributions.current[].uri
+    quote: ReproMan; http://www.nitrc.org/projects/reproman/
+    confidence: certain
+    captured: '2026-12-23'

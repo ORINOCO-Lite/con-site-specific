@@ -1,0 +1,11 @@
+record: xyzrins:projects/nibabel
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_002498
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_002498.json
+  locator: item.name and distributions.current[].uri
+  quote: NiBabel; http://nipy.org/nibabel/
+  confidence: certain
+  captured: '2026-12-23'

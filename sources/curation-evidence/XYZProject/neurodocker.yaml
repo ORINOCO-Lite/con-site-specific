@@ -17,3 +17,11 @@ assertions:
       made for a person with neither.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_017426
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_017426.json
+    locator: item.name and distributions.current[].uri
+    quote: Neurodocker; https://hub.docker.com/r/kaczmarj/neurodocker/
+    confidence: certain
+    captured: '2026-12-23'

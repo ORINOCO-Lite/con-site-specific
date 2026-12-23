@@ -1,0 +1,11 @@
+record: xyzrins:projects/brainlife-io
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_020940
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_020940.json
+  locator: item.name and distributions.current[].uri
+  quote: brainlife; https://brainlife.io/
+  confidence: certain
+  captured: '2026-12-23'

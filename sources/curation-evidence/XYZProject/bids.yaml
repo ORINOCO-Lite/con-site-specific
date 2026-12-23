@@ -170,3 +170,12 @@ assertions:
       the record here is the same project in its renewal, 2R24MH117179-06.
     confidence: certain
     captured: "2026-12-12"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_016124
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_016124.json
+    locator: item.name and distributions.current[].uri
+    quote: Brain Imaging Data Structure (BIDs); http://bids.neuroimaging.io
+    confidence: certain
+    captured: '2026-12-23'

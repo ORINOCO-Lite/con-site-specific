@@ -42,3 +42,11 @@ assertions:
       Lower bound: involvement that left no commit does not show here.
     confidence: certain
     captured: "2026-10-11"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_004401
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_004401.json
+    locator: item.name and distributions.current[].uri
+    quote: neurodebian; http://neuro.debian.net/
+    confidence: certain
+    captured: '2026-12-23'

@@ -1,0 +1,11 @@
+record: ror:049s0rh22
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_011180
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_011180.json
+  locator: item.name and distributions.current[].uri
+  quote: Dartmouth College; New Hampshire; USA; http://www.dartmouth.edu/
+  confidence: certain
+  captured: '2026-12-23'

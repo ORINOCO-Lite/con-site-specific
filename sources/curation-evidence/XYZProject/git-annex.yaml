@@ -1,6 +1,16 @@
 record: xyzrins:projects/git-annex
 format: con-association-evidence-v1
 
+assertions:
+  - path: /identifiers/0/notation
+    value: RRID:SCR_019087
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_019087.json
+    locator: item.name and distributions.current[].uri
+    quote: git-annex; https://git-annex.branchable.com
+    confidence: certain
+    captured: '2026-12-23'
+
 # NOT asserted.  The quote is YOH's, about UPSTREAM git-annex, and it was
 # filed against scikit-learn's overlay with Kyle Meyer as the proposed agent
 # -- wrong project and wrong person, neither of which any gate could see,

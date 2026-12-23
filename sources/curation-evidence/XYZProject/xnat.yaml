@@ -1,0 +1,11 @@
+record: xyzrins:projects/xnat
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_003048
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_003048.json
+  locator: item.name and distributions.current[].uri
+  quote: XNAT - The Extensible Neuroimaging Archive Toolkit; http://www.xnat.org
+  confidence: certain
+  captured: '2026-12-23'

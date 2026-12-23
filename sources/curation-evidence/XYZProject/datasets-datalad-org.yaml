@@ -25,3 +25,11 @@ assertions:
       First commit, by Yaroslav Halchenko, who made 729 of its 730 commits.
     confidence: certain
     captured: "2026-10-29"
+  - path: /identifiers/0/notation
+    value: RRID:SCR_019089
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_019089.json
+    locator: item.name and distributions.current[].uri
+    quote: datasets.datalad.org; http://datasets.datalad.org/
+    confidence: certain
+    captured: '2026-12-23'

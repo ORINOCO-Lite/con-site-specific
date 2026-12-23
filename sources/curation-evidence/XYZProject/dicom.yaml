@@ -1,0 +1,11 @@
+record: xyzrins:projects/dicom
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_008925
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_008925.json
+  locator: item.name and distributions.current[].uri
+  quote: DICOM standard; http://medical.nema.org/
+  confidence: certain
+  captured: '2026-12-23'

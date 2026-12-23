@@ -1,0 +1,11 @@
+record: xyzrins:projects/freesurfer
+format: con-association-evidence-v1
+assertions:
+- path: /identifiers/0/notation
+  value: RRID:SCR_001847
+  kind: registry
+  source: https://scicrunch.org/resolver/RRID:SCR_001847.json
+  locator: item.name and distributions.current[].uri
+  quote: FreeSurfer; http://surfer.nmr.mgh.harvard.edu/
+  confidence: certain
+  captured: '2026-12-23'

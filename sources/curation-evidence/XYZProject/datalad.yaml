@@ -71,3 +71,12 @@ assertions:
     note: The funding statement on www.datalad.org.
     confidence: certain
     captured: "2026-12-12"
+
+  - path: /identifiers/0/notation
+    value: RRID:SCR_003931
+    kind: registry
+    source: https://scicrunch.org/resolver/RRID:SCR_003931.json
+    locator: item.name and distributions.current[].uri
+    quote: DataLad; http://datalad.org/
+    confidence: certain
+    captured: '2026-12-23'
