@@ -394,14 +394,25 @@ shapes to look for by hand.
 
 ## What kind of organization
 
-An organization that ROR lists carries ROR's own `types` for it, one
-`dcterms:type` attribute each (`government`, `funder`, `education`, `company`,
-`healthcare`, `facility`, ...), copied from `https://api.ror.org/v2/organizations/<id>`
-and not judged here. A site that groups organizations, as the support page
-groups funders into federal, corporate and non-profit, derives its groups from
-these, so that a new funder needs no change in the site's code. An organization
-with a local pid whose ROR entry is known names it in `exact_mappings` and
-carries the types too (Meta).
+An organization carries what kind it is as `dcterms:type` attributes, one
+each, in the vocabulary of ROR's `types`: `archive`, `company`, `education`,
+`facility`, `funder`, `government`, `healthcare`, `nonprofit`, `other`. (These
+are literals, as ROR has them; a publication's type is its `kind`.)
+
+- An organization ROR lists has ROR's own types, copied from
+  `https://api.ror.org/v2/organizations/<id>` and not judged here, in
+  alphabetical order. The validator requires at least one.
+- One with a local pid whose ROR entry is known names it in `exact_mappings`
+  (`https://ror.org/<id>`) and carries ROR's types too (Meta).
+- One ROR does not list may be given types from the same vocabulary by the
+  curator (the Irv and Helga Cooper Foundation: `funder`, `nonprofit`).
+
+A site that groups organizations derives its groups from these, so that a
+new funder needs no change in the site's code. For the support page of
+centerforopenneuroscience.org the intended reading is, ignoring `funder` and
+taking the first that applies: `government` is Federal (of any country, and
+strictly any level of government), `company` is Corporate, and `nonprofit`,
+`healthcare` or `education` is Non-profit; anything else is left to the site.
 
 ## When CON itself began
 
