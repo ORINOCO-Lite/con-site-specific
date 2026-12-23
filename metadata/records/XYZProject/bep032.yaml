@@ -10,7 +10,7 @@ associated_with:
   - marcrel:led
   schema_type: dlthings:Association
 - description: 9 commits in the BEP's pull request, bids-standard/bids-specification
-    2307.
+    2307, 7 of them merges of master.
   object: xyzrins:persons/cody-baker
   roles:
   - marcrel:ctb
