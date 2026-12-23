@@ -59,5 +59,8 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: glalteva
   schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0009-0009-0668-6801
+  schema_type: xyzri:ORCID
 pid: xyzrins:persons/gergana-alteva
 schema_type: xyzri:XYZPerson

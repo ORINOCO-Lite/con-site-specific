@@ -12,6 +12,9 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: Founder of <a href="https://catalystneuro.com/">CatalystNeuro</a>; long-standing
     contributor to <a href="xyzrins:projects/dandi">DANDI</a> and <a href="xyzrins:projects/nwb">NWB</a>.
+- predicate: dlthings:github
+  schema_type: dlthings:AttributeSpecification
+  value: https://github.com/bendichter
 description: Founder of CatalystNeuro; long-standing contributor to DANDI and NWB.
 display_label: Ben Dichter
 family_name: Dichter
@@ -23,5 +26,8 @@ identifiers:
 - creator: rrid:SCR_002630
   notation: bendichter
   schema_type: dlthings:Identifier
+- creator: ror:04fa4r544
+  notation: 0000-0001-5725-6910
+  schema_type: xyzri:ORCID
 pid: xyzrins:persons/ben-dichter
 schema_type: xyzri:XYZPerson
