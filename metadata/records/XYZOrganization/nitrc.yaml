@@ -11,6 +11,10 @@ attributes:
 description: 'Neuroimaging Informatics Tools and Resources Clearinghouse: a registry of
   neuroimaging software, data and computational resources.'
 display_label: NITRC
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003430
+  schema_type: dlthings:Identifier
 name: NITRC
 pid: xyzrins:organizations/nitrc
 schema_type: xyzri:XYZOrganization

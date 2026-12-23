@@ -73,6 +73,10 @@ description: PyMVPA is a Python-based framework for neural decoding using multiv
   its general utility. PyMVPA also serves as a repository for sample data sets (e.g., Haxby
   et al. 2001) that has found wide applicability for education, development of new algorithms,
   or new analyses and independent research reports.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_006099
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/translational-research-infrastructure
   roles:

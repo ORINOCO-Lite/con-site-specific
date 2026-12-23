@@ -18,6 +18,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://github.com/pandas-dev/pandas
 description: Flexible and powerful data analysis and manipulation library for Python.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_018214
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/pandas
 schema_type: xyzri:XYZProject
 short_name: Pandas

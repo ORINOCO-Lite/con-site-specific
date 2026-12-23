@@ -12,6 +12,9 @@ display_label: dandiarchive.org
 identifiers:
 - notation: https://dandiarchive.org
   schema_type: dlthings:Identifier
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_017571
+  schema_type: dlthings:Identifier
 kind: schema:Service
 name: dandiarchive.org
 pid: xyzrins:instruments/dandiarchive-org

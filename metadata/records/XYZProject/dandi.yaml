@@ -57,6 +57,10 @@ description: Distributed Archives for Neurophysiology Data Integration (DANDI) i
   The platform is now available for data upload and distribution, and provides supplementary
   client tools to assist with introspection and organization of data following NWB standard.
 display_label: DANDI
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_017571
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-dandi
   roles:

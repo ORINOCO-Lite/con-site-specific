@@ -36,6 +36,10 @@ description: A family of specifications for describing neuroimaging experiments,
   data and their provenance, built on W3C PROV. NIDM-PROV is its provenance layer, and
   the ancestor of the provenance work now carried into BIDS as BEP028.
 display_label: NIDM
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_013667
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:

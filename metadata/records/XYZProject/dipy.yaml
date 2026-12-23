@@ -26,6 +26,10 @@ attributes:
   value: https://github.com/dipy/dipy
 description: 'Diffusion imaging in Python: a 3D/4D+ medical imaging library with methods
   for diffusion MRI, tractography, registration and segmentation.'
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_000029
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/dipy
 schema_type: xyzri:XYZProject
 short_name: Dipy

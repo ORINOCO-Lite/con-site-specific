@@ -8,6 +8,10 @@ attributes:
 description: Non-profit behind the Open Science Framework (OSF), working on transparency,
   reproducibility and openness in research practice.
 display_label: COS
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003239
+  schema_type: dlthings:Identifier
 name: Center for Open Science
 pid: xyzrins:organizations/cos
 schema_type: xyzri:XYZOrganization

@@ -19,6 +19,10 @@ characterized_by:
 description: Dartmouth College, Hanover, New Hampshire. Host institution of the Center
   for Open Neuroscience.
 display_label: Dartmouth College
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_011180
+  schema_type: dlthings:Identifier
 name: Dartmouth College
 pid: ror:049s0rh22
 schema_type: xyzri:XYZOrganization

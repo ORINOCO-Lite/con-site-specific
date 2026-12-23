@@ -11,6 +11,10 @@ attributes:
 description: International Neuroinformatics Coordinating Facility. Backed the grassroots
   standardization work on NIDM and BIDS.
 display_label: INCF
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002282
+  schema_type: dlthings:Identifier
 name: INCF
 pid: xyzrins:organizations/incf
 schema_type: xyzri:XYZOrganization

@@ -23,6 +23,10 @@ generated_by:
 - at_time: '2018-02-05'
   object: xyzrins:projects/repronim-trd3
   schema_type: dlthings:Generation
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_017184
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-repronim
   roles:

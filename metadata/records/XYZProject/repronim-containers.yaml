@@ -61,6 +61,10 @@ description: ReproNim/containers is a DataLad dataset providing a ready-to-use "
   making it trivial to pin and share exact software environments alongside data and workflows.
   Included as a subdataset, it becomes a building block of research objects that follow the
   STAMPED principles.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_018467
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/97ded4aa-108d-4b84-8195-d6076dce63ce
   roles:

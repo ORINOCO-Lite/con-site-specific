@@ -18,6 +18,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://github.com/NeuralEnsemble/PyNN
 description: Simulator-independent specification of neuronal network models in Python.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_002715
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/pynn
 schema_type: xyzri:XYZProject
 short_name: PyNN

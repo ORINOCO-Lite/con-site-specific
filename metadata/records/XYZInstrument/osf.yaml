@@ -8,6 +8,10 @@ attributes:
 description: 'Open Science Framework: registration, preprint and project-management platform
   operated by the Center for Open Science.'
 display_label: OSF
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_003238
+  schema_type: dlthings:Identifier
 kind: schema:Service
 name: Open Science Framework
 pid: xyzrins:instruments/osf

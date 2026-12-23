@@ -13,6 +13,10 @@ attributes:
   value: Public research university in Austin, Texas.
 description: Public research university in Austin, Texas.
 display_label: University of Texas at Austin
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_005900
+  schema_type: dlthings:Identifier
 name: University of Texas at Austin
 pid: ror:00hj54h04
 schema_type: xyzri:XYZOrganization

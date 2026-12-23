@@ -44,6 +44,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: https://psychopy.org
 description: Open-source package for running experiments in Python, created by Jon Peirce.
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_006571
+  schema_type: dlthings:Identifier
 pid: xyzrins:projects/psychopy
 schema_type: xyzri:XYZProject
 short_name: PsychoPy

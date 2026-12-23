@@ -19,6 +19,10 @@ description: German federal ministry that funds research, and the German side of
   here; ROR now lists it as the Federal Ministry of Research, Technology and Space
   (BMFTR).
 display_label: BMBF
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_005066
+  schema_type: dlthings:Identifier
 name: Federal Ministry of Education and Research
 pid: ror:04pz7b180
 schema_type: xyzri:XYZOrganization

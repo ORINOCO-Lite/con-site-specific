@@ -75,6 +75,10 @@ description: HeuDiConv is a flexible DICOM converter for organizing brain imagin
   DBIC (Dartmouth Brain Imaging Center), it already facilitates reproducible research, data
   sharing, and uploads to central archives such as NDA.
 display_label: HeuDiConv / ReproIn
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_017427
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:

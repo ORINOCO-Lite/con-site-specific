@@ -13,6 +13,10 @@ attributes:
   value: Public research university in Montreal, Quebec.
 description: Public research university in Montreal, Quebec.
 display_label: McGill University
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_011388
+  schema_type: dlthings:Identifier
 name: McGill University
 pid: ror:01pxwe438
 schema_type: xyzri:XYZOrganization

@@ -6,6 +6,10 @@ attributes:
   schema_type: dlthings:AttributeSpecification
   value: National Institutes of Health
 display_label: NIH
+identifiers:
+- creator: rrid:SCR_005400
+  notation: RRID:SCR_011417
+  schema_type: dlthings:Identifier
 name: National Institutes of Health
 pid: ror:01cwqze88
 schema_type: xyzri:XYZOrganization
