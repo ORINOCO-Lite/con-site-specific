@@ -65,6 +65,10 @@ description: Ecosystem for Multi-modal Brain-behavior Experimentation and Resear
   is being kick-started based on DANDI to provide data upload and distribution. CON is working
   on integration with DANDI and involved standards.
 display_label: EMBER
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:ember
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-ember
   roles:

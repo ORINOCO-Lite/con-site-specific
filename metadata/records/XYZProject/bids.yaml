@@ -111,6 +111,10 @@ attributes:
 description: BIDS is a project led by a steering group elected by the BIDS community to provide
   a simple and intuitive way to organize and describe your neuroimaging and behavioral data.
 display_label: Brain Imaging Data Structure (BIDS)
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:bids
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:

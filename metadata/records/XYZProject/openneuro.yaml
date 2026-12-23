@@ -48,6 +48,10 @@ description: OpenNeuro is likely the oldest and the most well known BRAIN Initia
   by our early DataLad crawling of its OpenfMRI.org precursor, it is now using git-annex directly
   as its core technology. CON is contributing in ensuring availability of recent versions
   of git-annex and DataLad, involved standardization efforts, and inter-archive collaborations.
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:openneuro
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:grants/nih-openneuro
   roles:

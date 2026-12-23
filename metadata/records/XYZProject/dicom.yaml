@@ -25,6 +25,10 @@ description: The standard for medical imaging data and its exchange, and the for
   MRI scanner writes. Everything downstream -- BIDS layouts, HeuDiConv, ReproIn -- starts
   from what the scanner put in the DICOM header.
 display_label: DICOM
+identifiers:
+- creator: xyzrins:projects/neuroschema
+  notation: neuroschema:dicom
+  schema_type: dlthings:Identifier
 influenced_by:
 - object: xyzrins:objectives/cross-standards-harmonization
   roles:
